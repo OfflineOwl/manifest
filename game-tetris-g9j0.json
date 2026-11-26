@@ -1,9 +1,9 @@
 {
   "id": "g9j0",
-  "version": "1.0.0",
-  "title": "Tetris",
-  "description": "The legendary falling blocks game. Rotate and place tetrominoes to complete lines. Speed increases with level. Touch and keyboard controls supported.",
-  "shortDescription": "Classic falling blocks puzzle",
+  "version": "1.0.1",
+  "title": "Block Drop",
+  "description": "Rotate and stack falling blocks to clear lines. Speed increases with level. Touch and keyboard controls supported.",
+  "shortDescription": "Falling blocks puzzle",
   "type": "game",
   "category": "entertainment",
   "tags": ["game", "puzzle", "classic", "arcade", "offline"],
@@ -18,7 +18,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-26T00:00:00.000Z",
   "verified": true,
   "featured": true,
   "priority": 30
