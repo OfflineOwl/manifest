@@ -2,15 +2,16 @@
   "id": "g4j1",
   "version": "1.0.0",
   "title": "When Stay Silent",
-  "description": "Explains when silence matters in active threats and for operational security, and how to practice radio, sound, light, and digital discipline, including going dark. Covers keeping family in contact during silence with pre-arranged signals and when and how to break silence.",
-  "shortDescription": "Radio, sound, light, and digital silence during threats, and breaking it",
+  "description": "Explains what to keep off public channels in an emergency (an empty home, your location, supplies, and personal details) and who should still be told directly. Covers social media during evacuations, impostors at the door, open radio channels, and hiding quietly from an attacker, alongside the things you must never stay silent about: calling or texting 911, telling rescuers where people are, medical needs, and asking for help. Includes a checklist, a drill, and practice scenarios.",
+  "shortDescription": "What to keep private in a disaster, and what you must always speak up about",
   "type": "guide",
   "category": "communication",
   "tags": [
     "silence",
     "security",
     "communication",
-    "safety"
+    "safety",
+    "privacy"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -23,7 +24,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

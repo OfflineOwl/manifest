@@ -2,8 +2,8 @@
   "id": "p4s1",
   "version": "1.0.0",
   "title": "Pet Preparedness",
-  "description": "Lists pet emergency kit supplies and covers evacuation planning, including what to do if you can't take your pets, and sheltering in place while keeping them calm. Includes pet first aid signs and kit, plus specifics for dogs, cats, small animals, and birds.",
-  "shortDescription": "Pet kits, evacuating or sheltering with animals, and pet first aid",
+  "description": "Covers pet ID and microchips, carriers, a one-to-two-week pet kit, and where to go when shelters will not take animals. Includes evacuating and sheltering in place with pets, human foods that poison them, disease risks after a disaster, handling an injured pet, and notes for cats, birds, reptiles, small mammals, and livestock.",
+  "shortDescription": "Pet ID, kits, evacuating with animals, and foods that poison pets",
   "type": "guide",
   "category": "survival",
   "tags": [
@@ -23,7 +23,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

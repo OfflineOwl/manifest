@@ -2,15 +2,16 @@
   "id": "u4x1",
   "version": "1.0.0",
   "title": "Long Term Recovery",
-  "description": "Maps recovery from days to years and covers financial steps, insurance claims and assistance, temporary housing, returning home, and rebuilding decisions. Includes emotional recovery for adults and children, community recovery, mitigation, and week-1 through year-1 checklists.",
-  "shortDescription": "Rebuilding finances, housing, and wellbeing in the months after a disaster",
+  "description": "A working guide to the months after a disaster: returning home safely, the 48-hour mold clock, documenting damage, and handling insurance claims. Explains how to register for FEMA Individual Assistance and appeal a decision, SBA disaster loans, tax and legal help, and the FTC's rules for avoiding contractor fraud. Covers the usual emotional timeline, the Disaster Distress Helpline (1-800-985-5990), and what differs outside the US.",
+  "shortDescription": "After the disaster: claims, FEMA, SBA loans, mold, scams and coping",
   "type": "guide",
   "category": "survival",
   "tags": [
     "recovery",
     "long-term",
     "rebuilding",
-    "planning"
+    "insurance",
+    "fema"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -23,7 +24,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

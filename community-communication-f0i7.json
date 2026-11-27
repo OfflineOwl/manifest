@@ -2,15 +2,16 @@
   "id": "f0i7",
   "version": "1.0.0",
   "title": "Community Communication",
-  "description": "Shows how to build a neighborhood contact network using phone trees, FRS/GMRS radios, and physical message boards. Covers clear message formats, confirmation, visual check-in signals, physical rounds, and choosing a community meeting point and schedule.",
-  "shortDescription": "Phone trees, FRS/GMRS radios, message boards, and neighborhood check-ins",
+  "description": "How to organize a block of 15 to 20 homes so messages still move when phones fail: a group text and printed phone tree, FRS and GMRS radios with the real FCC license, power and range facts, OK / HELP door signs, check-in rounds, and a message board at an agreed meeting spot. Covers clear message formats, who to check on first, privacy, and programs such as CERT and Map Your Neighborhood, with a practice drill and scenarios.",
+  "shortDescription": "Phone trees, FRS/GMRS radios, OK/HELP door signs and block check-ins",
   "type": "guide",
   "category": "communication",
   "tags": [
     "community",
     "communication",
     "neighbors",
-    "network"
+    "network",
+    "radio"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -23,7 +24,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

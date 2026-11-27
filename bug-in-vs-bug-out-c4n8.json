@@ -1,16 +1,19 @@
 {
   "id": "c4n8",
   "version": "1.0.0",
-  "title": "Bug In vs Bug Out",
-  "description": "Interactive assessment: seven questions about your home's safety, official guidance, supplies, the threat, routes, destination, and family mobility produce a bug-in or bug-out recommendation with a confidence score and next steps.",
-  "shortDescription": "Answer seven questions to get a shelter-or-evacuate recommendation",
-  "type": "guide",
+  "title": "Stay or Go",
+  "description": "Decide whether to shelter at home or evacuate (bug in or bug out). A short question tree puts official instructions and immediate danger first, then asks whether a threat can reach you and whether you can still leave safely, and ends in clear next steps. Includes a before-you-leave checklist, a days-of-water calculator, a ready-to-stay checklist, and four judgment scenarios to practice on.",
+  "shortDescription": "Shelter at home or evacuate? A question tree with next steps",
+  "type": "tool",
   "category": "survival",
   "tags": [
     "evacuation",
     "shelter",
     "decision",
-    "planning"
+    "planning",
+    "bug in",
+    "bug out",
+    "interactive"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -23,7 +26,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

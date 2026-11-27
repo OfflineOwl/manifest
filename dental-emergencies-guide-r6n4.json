@@ -2,8 +2,8 @@
   "id": "r6n4",
   "version": "1.0.0",
   "title": "Dental Emergencies",
-  "description": "Covers toothache relief, saving a knocked-out tooth, broken or chipped teeth, and placing commercial or improvised temporary fillings. Includes managing dental abscesses and their danger signs, loose teeth, stray orthodontic wires, a dental emergency kit, and when to see a dentist.",
-  "shortDescription": "Toothaches, knocked-out teeth, temporary fillings, and abscess care",
+  "description": "Step-by-step handling of a knocked-out tooth (replant it or keep it in milk, never dry), the red flags that mean an emergency room instead of a dentist, and safe label limits for over-the-counter pain relief. Also covers broken teeth, toothache, abscesses, lost fillings and crowns, a dental kit, and why leftover antibiotics, clove oil, and home extractions are the wrong move.",
+  "shortDescription": "Knocked-out teeth, abscess red flags, and safe pain relief until a dentist",
   "type": "guide",
   "category": "medical",
   "tags": [
@@ -24,8 +24,9 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-03-16T00:00:00.000Z",
-  "updatedAt": "2026-03-16T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
-  "priority": 50
+  "priority": 50,
+  "timeCritical": true
 }

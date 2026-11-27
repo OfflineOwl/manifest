@@ -2,15 +2,16 @@
   "id": "x7a5",
   "version": "1.0.0",
   "title": "Family Signaling",
-  "description": "Plain-text guide to letting family know you're safe without phones: visual signals at home, check-in schedules, rally point and vehicle signals, whistle codes, and hidden written messages. Covers out-of-area contacts, FRS/GMRS and ham radio, neighborhood signals, and setting up your own system.",
-  "shortDescription": "Window signals, whistle codes, hidden notes, and check-in schedules",
+  "description": "Plain-text guide to simple family signals for when phones are dead: three whistle blasts or flashes for help, the OK / HELP door sign, agreed note spots, and fixed check-in times at meeting places. Covers what to teach a lost child (stay put, hug a tree, blow three times), what to do if trapped, vehicle signals, and adjustments for people who cannot hear or see a signal, with a fill-in family signal card, a drill and scenarios.",
+  "shortDescription": "Three whistle blasts, OK/HELP door signs, family notes and check-in times",
   "type": "guide",
   "category": "communication",
   "tags": [
     "signaling",
     "family",
     "communication",
-    "emergency"
+    "emergency",
+    "whistle"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -23,7 +24,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

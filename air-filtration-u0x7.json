@@ -2,13 +2,14 @@
   "id": "u0x7",
   "version": "1.0.0",
   "title": "Air Filtration",
-  "description": "Explains MERV ratings, HEPA, and activated carbon, then shows how to filter air with your HVAC, a portable HEPA unit, or a DIY box-fan filter. Covers setting up a clean room, when to wear N95 or P100 masks, and reading the Air Quality Index.",
-  "shortDescription": "MERV, HEPA, and carbon filters, DIY box-fan purifiers, and N95/P100 masks",
+  "description": "How to clean indoor air during wildfire smoke, ash, or dust: setting up a clean room, sizing a HEPA air cleaner by CADR, building a safe box-fan filter with a MERV 13 filter, and upgrading central air. Explains MERV, HEPA, and AQI numbers, which respirators work outdoors, and what filters cannot remove, including carbon monoxide and other gases.",
+  "shortDescription": "Clean rooms, CADR sizing, safe box-fan filters, and what filters can't stop",
   "type": "guide",
   "category": "survival",
   "tags": [
     "air",
     "filtration",
+    "smoke",
     "cbr",
     "protection"
   ],
@@ -23,7 +24,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

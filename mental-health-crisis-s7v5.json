@@ -2,15 +2,16 @@
   "id": "s7v5",
   "version": "1.0.0",
   "title": "Mental Health Crisis",
-  "description": "Explains normal stress reactions and the five core actions of psychological first aid, with what to say. Covers the 5-4-3-2-1 grounding technique and breathing, supporting children, panic attacks and dissociation, asking about suicide, caregiver burnout, and when to get professional help.",
-  "shortDescription": "Psychological first aid, grounding techniques, and suicide risk checks",
+  "description": "How to give psychological first aid after a disaster using Look, Listen, Link: what to say, what to avoid, and why pushing people to talk does not help. Covers grounding and panic attacks, the five steps for someone thinking about suicide with US crisis lines (call or text 988), children's reactions by age, helper self-care, and when to get professional help.",
+  "shortDescription": "Psychological first aid, calming techniques, 988, and helping children cope",
   "type": "guide",
   "category": "medical",
   "tags": [
     "mental-health",
     "crisis",
     "psychological",
-    "support"
+    "support",
+    "suicide-prevention"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -23,8 +24,9 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
-  "priority": 50
+  "priority": 50,
+  "timeCritical": true
 }

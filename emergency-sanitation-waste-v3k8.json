@@ -2,15 +2,16 @@
   "id": "v3k8",
   "version": "1.0.0",
   "title": "Emergency Sanitation & Waste Disposal",
-  "description": "Covers four emergency toilet options, from a bucket toilet to an outdoor latrine, and how to manage used waste bags, greywater, garbage, and pests. Includes handwashing, spotting sanitation-related illness, disinfecting without bleach, a supply checklist, and apartment, infant, and elder care situations.",
-  "shortDescription": "Bucket toilets, bagged waste, greywater, garbage, and handwashing",
+  "description": "What to do when toilets cannot be flushed: when not to flush after an earthquake or flood, the twin-bucket toilet, the lined toilet, and cat holes and latrines at safe distances from water. Covers storing waste bags, handwashing, bleach disinfection, garbage and pests, septic systems, and apartments, children, and older adults. Includes a practice drill and decision scenarios.",
+  "shortDescription": "When not to flush, twin-bucket toilets, latrine siting, waste storage",
   "type": "guide",
   "category": "food-water",
   "tags": [
     "sanitation",
     "hygiene",
     "waste",
-    "health"
+    "health",
+    "toilet"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -23,7 +24,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-03-16T00:00:00.000Z",
-  "updatedAt": "2026-03-16T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

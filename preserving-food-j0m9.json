@@ -2,13 +2,15 @@
   "id": "j0m9",
   "version": "1.0.0",
   "title": "Preserving Food",
-  "description": "Covers sun, air, and fire drying and making jerky, salt curing with a basic cure mix, smoking with an improvised smoker, quick pickling, and fermenting sauerkraut. Also explains root cellaring, canning without power, and the spoilage signs to watch for.",
-  "shortDescription": "Drying, jerky, salt curing, smoking, pickling, and root cellars",
+  "description": "An overview of keeping food without power: sun and heat drying, safe jerky, sauerkraut and fermenting, vinegar pickling, and cool storage in a root cellar, each with its real safety limits. Explains why salt curing and smoking are not emergency improvisations, and points to the canning guide for jars. Includes a which-method-for-which-food table, practice scenarios, and botulism warning signs.",
+  "shortDescription": "Drying, fermenting, pickling and root cellars, with their real safety limits",
   "type": "guide",
   "category": "food-water",
   "tags": [
     "preservation",
-    "canning",
+    "drying",
+    "fermenting",
+    "root-cellar",
     "food",
     "storage"
   ],
@@ -23,7 +25,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

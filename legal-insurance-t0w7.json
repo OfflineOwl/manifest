@@ -2,8 +2,8 @@
   "id": "t0w7",
   "version": "1.0.0",
   "title": "Legal Insurance",
-  "description": "Explains insurance coverage types, what to know about your policy, and building a home inventory, then how to file claims successfully after a disaster. Covers essential legal documents, FEMA and SBA disaster assistance, and protecting property before and after an event.",
-  "shortDescription": "Coverage types, home inventories, filing claims, and FEMA aid",
+  "description": "General information, not legal advice: what home and renters policies usually cover and exclude, why flood and earthquake need separate coverage, the 30-day NFIP waiting period, and how to document and file a claim. Also covers FEMA and SBA help versus insurance, wills, powers of attorney and advance directives, disaster fraud, and free Disaster Legal Services.",
+  "shortDescription": "What insurance covers, filing claims, FEMA aid, legal papers, and scams",
   "type": "guide",
   "category": "survival",
   "tags": [
@@ -23,7 +23,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

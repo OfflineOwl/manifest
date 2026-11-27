@@ -2,8 +2,8 @@
   "id": "h3f9",
   "version": "1.0.0",
   "title": "Clothing Repair & Sewing Basics",
-  "description": "Builds an emergency sewing kit and teaches threading, tying off, and four hand stitches (running, back, whip, blanket). Walks through replacing buttons, patching, zipper fixes, hemming, and darning, plus repairing tents, tarps, backpacks, and sleeping bags.",
-  "shortDescription": "Hand stitches, patches, buttons, zippers, and tent and pack repairs",
+  "description": "A small repair kit and the three hand stitches that fix most problems (running stitch, backstitch and whipstitch), written as step-by-step text that works without pictures. Covers threading and finishing off, mending a split seam, sewing on a button with a thread shank, patching holes, and quick fixes for hems, socks, zippers, straps and waterproof fabrics, with a ten-minute practice drill.",
+  "shortDescription": "A mint-tin repair kit and three stitches: seams, buttons and patches",
   "type": "guide",
   "category": "survival",
   "tags": [
@@ -24,7 +24,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-03-16T00:00:00.000Z",
-  "updatedAt": "2026-03-16T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

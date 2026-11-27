@@ -2,15 +2,15 @@
   "id": "m8p5",
   "version": "1.0.0",
   "title": "Defensive Tools",
-  "description": "Reviews legal, non-lethal options for civilians, focusing on pepper spray (effectiveness, legality, use) and personal alarms, plus everyday items for improvised defense. Covers where to train and the legal principles governing when force is justified.",
-  "shortDescription": "Pepper spray, personal alarms, improvised defense, and use-of-force law",
+  "description": "Covers the non-weapon safety tools that mainstream emergency agencies recommend: a flashlight by every bed, a whistle or personal alarm, a charged phone and power bank, working door and window locks, smoke and carbon monoxide alarms, a first aid kit, and a fire extinguisher. Gives a brief, neutral note on pepper spray (laws vary by place, training and storage matter, first aid for exposure) and explains that weapons are outside the guide's scope. Includes a checklist, a reach-test drill, and practice scenarios.",
+  "shortDescription": "Everyday safety tools: light, whistle, phone, locks, and alarms",
   "type": "guide",
   "category": "survival",
   "tags": [
     "defense",
     "tools",
     "safety",
-    "legal"
+    "personal-safety"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -23,7 +23,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

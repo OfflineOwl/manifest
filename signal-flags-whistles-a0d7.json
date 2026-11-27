@@ -2,15 +2,17 @@
   "id": "a0d7",
   "version": "1.0.0",
   "title": "Signal Flags Whistles",
-  "description": "Plain-text reference on standard whistle signals, signal mirrors and flashlight SOS, flags and distress cloth, smoke and signal fires, and flares. Covers ground and body signals for aircraft and setting up a family signal system.",
-  "shortDescription": "Whistle codes, signal mirrors, SOS, ground-to-air and body signals",
+  "description": "Plain-text guide to being found when you are lost or stranded: three of anything as the distress signal, whistle and light patterns, SOS, and how to aim a signal mirror. Gives the five FAA ground-to-air symbols and the body signals aircraft crews recognize (one waving arm means all OK), with fire and flare cautions, a pocket kit list, a practice drill and scenarios.",
+  "shortDescription": "Distress signals rescuers recognize: whistle, mirror, SOS, ground-to-air",
   "type": "guide",
   "category": "communication",
   "tags": [
     "signals",
     "flags",
     "whistles",
-    "communication"
+    "communication",
+    "distress",
+    "rescue"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -23,7 +25,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

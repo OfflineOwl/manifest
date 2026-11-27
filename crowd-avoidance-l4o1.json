@@ -2,8 +2,8 @@
   "id": "l4o1",
   "version": "1.0.0",
   "title": "Crowd Avoidance",
-  "description": "Explains crowd crush versus stampede and how planning and awareness keep you out of dangerous crowds. Covers positioning and movement inside a crowd, what to do if you or others fall, surviving a surge, and protests, stadium events, and panic situations.",
-  "shortDescription": "Avoid crowd crush, position yourself in a crowd, and survive a surge",
+  "description": "Explains how crowd crushes kill by compression, the density warning signs you can feel, and how to choose safer spots and leave early. Covers what to do if you are caught in a crush (arms up, stay on your feet, move diagonally to the edge), avoiding demonstrations that turn violent, and CDC first aid for tear gas and pepper spray. Includes a household drill and practice scenarios.",
+  "shortDescription": "Spot a dangerous crowd early, survive a crush, and handle tear gas",
   "type": "guide",
   "category": "survival",
   "tags": [
@@ -23,8 +23,9 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
-  "priority": 50
+  "priority": 50,
+  "timeCritical": true
 }

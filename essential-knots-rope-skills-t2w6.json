@@ -2,16 +2,16 @@
   "id": "t2w6",
   "version": "1.0.0",
   "title": "Essential Knots & Rope Skills",
-  "description": "Teaches ten essential knots, including the bowline, clove hitch, taut-line hitch, trucker's hitch, and Prusik, with a quick guide to which knot to use when. Covers rope inspection and retirement, paracord specs and uses, and square, diagonal, and tripod lashings for shelters.",
-  "shortDescription": "Ten survival knots, paracord uses, rope care, and shelter lashings",
+  "description": "Seven genuinely useful knots with step-by-step tying text, a check for each, and what each one is and is not for: square knot, clove hitch, bowline, taut-line hitch, two half hitches, sheet bend and figure-eight stopper. Covers rope words, choosing rope, inspecting and retiring it, and care, and points to the Knot Camp app for interactive 3D practice. Utility knots only, not climbing or life-safety instruction.",
+  "shortDescription": "Seven everyday knots, what each is for and not for, plus rope care",
   "type": "guide",
   "category": "survival",
   "tags": [
     "knots",
     "rope",
     "paracord",
-    "shelter",
-    "skills"
+    "skills",
+    "camping"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -24,7 +24,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-03-16T00:00:00.000Z",
-  "updatedAt": "2026-03-16T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

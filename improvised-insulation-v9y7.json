@@ -2,8 +2,8 @@
   "id": "v9y7",
   "version": "1.0.0",
   "title": "Improvised Insulation",
-  "description": "Explains how homes lose heat, then how to insulate windows, doors, and floors with blankets, bubble wrap, cardboard, and plastic sheeting and create a single warm room. Covers personal layering, sleeping warm, R-values of improvised materials, and insulating tents and vehicles overnight.",
-  "shortDescription": "Insulate windows, doors, and floors with blankets, bubble wrap, and cardboard",
+  "description": "Shows how to stay warm when the heat is out by insulating people first and one small room second: blocking drafts, covering windows and floors, building a tent or blanket den, layering clothes, and sleeping warm. Includes hypothermia warning signs, carbon monoxide and fire rules (never ovens, grills, or camp stoves), adjustments for babies and older adults, and when to leave for a warming center.",
+  "shortDescription": "Keep one room and its people warm with blankets, plastic, and layers",
   "type": "guide",
   "category": "shelter",
   "tags": [
@@ -23,7 +23,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

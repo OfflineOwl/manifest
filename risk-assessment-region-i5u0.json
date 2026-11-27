@@ -1,16 +1,17 @@
 {
   "id": "i5u0",
   "version": "1.0.0",
-  "title": "Risk Assessment Region",
-  "description": "Interactive tool: choose one of ten US regions, from the Northeast to Hawaii, to see its main hazards, top preparation priorities, and regional resources, so you prepare for what's actually likely where you live.",
-  "shortDescription": "Pick your US region to see its top hazards and preparation priorities",
-  "type": "guide",
+  "title": "Know Your Risks",
+  "description": "Work out which hazards your household should actually plan for where you live. Tick what is true of your home, from flood-prone ground to wildland edge to earthquake country, and get a list ordered by how much warning each hazard gives, with the first thing to do about each. Includes the official US lookups for checking your own address, a 20-minute household risk review and a practice quiz.",
+  "shortDescription": "Tick your local hazards, see what to plan for first, then verify it",
+  "type": "tool",
   "category": "survival",
   "tags": [
     "risk",
     "assessment",
     "planning",
-    "regional"
+    "regional",
+    "interactive"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -23,7 +24,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

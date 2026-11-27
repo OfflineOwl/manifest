@@ -2,8 +2,8 @@
   "id": "e6h3",
   "version": "1.0.0",
   "title": "Offline Maps Nav",
-  "description": "Explains when GPS fails and how to download offline digital maps, then which paper maps to keep and how to read scale and find your location. Covers compass basics and declination, natural navigation, staying found, and an emergency navigation kit.",
-  "shortDescription": "Downloading offline maps, paper map reading, and basic compass use",
+  "description": "Explains that phone GPS works without cell service but the map must be downloaded first, with the documented steps and offline limits for Google Maps and Apple Maps. Covers what offline routing cannot see, paper road maps and free USGS topographic maps, reading scale, sharing a meeting point by plain description or decimal-degree coordinates, and battery habits. Includes a navigation kit checklist, a drill, and practice scenarios.",
+  "shortDescription": "Download maps before you need them, carry paper, share exact locations",
   "type": "guide",
   "category": "communication",
   "tags": [
@@ -23,7 +23,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

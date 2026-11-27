@@ -2,15 +2,16 @@
   "id": "y6b3",
   "version": "1.0.0",
   "title": "PPE Civilians",
-  "description": "Explains mask types and proper use, eye protection, glove types and safe removal, protective clothing and suits, hard hats, and hearing protection, with when to use each. Ends with basic and enhanced PPE kits.",
-  "shortDescription": "Masks, eye and hand protection, protective suits, and building a kit",
+  "description": "What respirators, gloves, goggles, and other protective gear can and cannot do. Covers N95 and P100 respirators, why they do not protect against gases or low oxygen, fit and seal checks, spotting real NIOSH approval, glove and eye protection choices, the CDC order for putting gear on and taking it off, and the limits of improvised protection. Includes a kit list, a practice drill, and decision scenarios.",
+  "shortDescription": "N95 and P100 limits, seal checks, gloves, goggles, safe removal order",
   "type": "guide",
   "category": "survival",
   "tags": [
     "ppe",
     "protection",
     "equipment",
-    "safety"
+    "safety",
+    "respirator"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -23,7 +24,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

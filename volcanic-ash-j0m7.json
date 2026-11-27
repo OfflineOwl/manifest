@@ -2,8 +2,8 @@
   "id": "j0m7",
   "version": "1.0.0",
   "title": "Volcanic Ash",
-  "description": "Plain-text reference on what volcanic ash is and its health hazards, preparing your home and supplies, and staying safe during ashfall, including driving. Covers protecting lungs, eyes, and skin, clearing roofs and disposing of ash, and concerns for water, children, pets, and electronics.",
-  "shortDescription": "Protect your lungs, eyes, home, car, and water during and after ashfall",
+  "description": "Plain-text guide to ashfall based on USGS and IVHHN guidance: sheltering indoors, which masks work (and why wetting a cloth does not), eye protection and contact lenses, roof loading and when clearing a roof is too dangerous, and driving only in an emergency. Covers water supplies, pets and livestock, and cleanup without soaking, dry sweeping, or washing ash into drains.",
+  "shortDescription": "Shelter, masks, eyes, roof loads, driving, water, and cleanup in ashfall",
   "type": "guide",
   "category": "survival",
   "tags": [
@@ -23,8 +23,9 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
-  "priority": 50
+  "priority": 50,
+  "timeCritical": true
 }

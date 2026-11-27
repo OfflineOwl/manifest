@@ -2,15 +2,17 @@
   "id": "d2g9",
   "version": "1.0.0",
   "title": "Emergency Codes",
-  "description": "Fill-in templates for family safe words, phone codes hidden in normal conversation, and duress codes, plus home, vehicle, and meeting-point signals, whistle patterns, and written shorthand. Covers verifying identity, codes children can remember, and building a family code card.",
-  "shortDescription": "Family safe words, duress codes, whistle patterns, and fill-in code cards",
+  "description": "Explains what hospital color codes, school terms such as Hold, Secure and Lockdown, and public alerts usually mean, and why facility codes are not standardized from one building to the next, so you should ask staff rather than guess. Covers the alert terms that are standard in the US (watch, warning, phone alerts), plain-language radio habits and procedure words, the phonetic alphabet, and a single family password, with a practice drill and scenarios.",
+  "shortDescription": "Hospital, school and alert codes explained, plus the phonetic alphabet",
   "type": "guide",
   "category": "communication",
   "tags": [
     "codes",
     "signals",
     "family",
-    "communication"
+    "communication",
+    "alerts",
+    "phonetic alphabet"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -23,7 +25,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

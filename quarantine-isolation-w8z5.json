@@ -2,8 +2,8 @@
   "id": "w8z5",
   "version": "1.0.0",
   "title": "Quarantine Isolation",
-  "description": "Defines isolation (for the sick) and quarantine (for the exposed) and when each is used. Covers setting up and ending home isolation, quarantine monitoring and duration, supplies for the sick room and caregiver, and coping with the mental strain.",
-  "shortDescription": "The difference between the two, and how to run each at home",
+  "description": "Explains the difference between isolation (for the sick) and quarantine (for the exposed), with emergency warning signs for adults and children. Covers how long to stay apart for flu and other respiratory viruses, norovirus, measles, and chickenpox, how to set up a sick room, caregiver precautions, CDC bleach dilutions, and coping. Includes a practice drill and decision scenarios.",
+  "shortDescription": "Who isolates, who quarantines, how long, and how to run a sick room",
   "type": "guide",
   "category": "medical",
   "tags": [
@@ -23,7 +23,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

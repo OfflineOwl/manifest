@@ -1,16 +1,17 @@
 {
   "id": "l8o7",
   "version": "1.0.0",
-  "title": "Rationing Calorie Planning",
-  "description": "Interactive calculator: enter each household member's age and activity, your total calories and days of water, and a rationing level from full to 40%. It estimates how many days your food will last and each person's daily intake, with calorie figures for common foods.",
-  "shortDescription": "Calculator: how long your food lasts at each rationing level",
-  "type": "guide",
+  "title": "Ration Planner",
+  "description": "Interactive planner: count your household by age group, your food calories, and your drinking water, and see how long supplies last at full, three-quarter, and half rations using Dietary Guidelines calorie figures. Only healthy adults are ever cut and never below half; children, pregnancy, breastfeeding, and medical needs stay on full rations, and drinking water is never rationed. Includes the rules, a calorie-needs table, a supply-count checklist, and four judgment scenarios.",
+  "shortDescription": "How long food and water last, and who can safely eat less",
+  "type": "tool",
   "category": "food-water",
   "tags": [
     "rationing",
     "calories",
     "nutrition",
-    "planning"
+    "planning",
+    "interactive"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -23,7 +24,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

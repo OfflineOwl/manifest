@@ -2,16 +2,16 @@
   "id": "w4x1",
   "version": "1.0.0",
   "title": "Food Canning & Preservation",
-  "description": "Step-by-step water bath canning for high-acid foods and pressure canning for low-acid foods, with processing times and botulism prevention. Also covers dehydrating, curing and smoking meat, fermenting sauerkraut, kimchi, and pickles, tested starter recipes, and labeling and shelf life.",
-  "shortDescription": "Water bath and pressure canning, botulism safety, drying, smoking, fermenting",
+  "description": "A home canning deep-dive built on USDA and National Center for Home Food Preservation guidance: which foods need a pressure canner and which can go in boiling water, the step-by-step process for each, altitude adjustments, and tomato acidification. Covers the methods that are not safe, testing seals and storage, how to spot and dispose of a suspect jar, and the signs of botulism.",
+  "shortDescription": "Safe home canning: pressure vs boiling water, altitude, botulism, bad jars",
   "type": "guide",
   "category": "food-water",
   "tags": [
     "canning",
     "preservation",
     "food-storage",
-    "dehydrating",
-    "smoking"
+    "pressure-canning",
+    "botulism"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -24,7 +24,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-03-16T00:00:00.000Z",
-  "updatedAt": "2026-03-16T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

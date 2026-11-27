@@ -2,8 +2,8 @@
   "id": "b8d5",
   "version": "1.0.0",
   "title": "Emergency Gardening & Food Growing",
-  "description": "Ranks beginner, high-calorie, and nutrient-boosting crops and walks through starting a survival garden in the ground, raised beds, or containers. Covers composting, seed saving, season extension, chemical-free pest control, watering strategies, and a monthly planting calendar.",
-  "shortDescription": "Beginner crops, raised beds, containers, composting, and seed saving",
+  "description": "Gives realistic yields and time to harvest for fast crops and calorie crops, and shows why a garden supplements stored food but does not replace it. Covers site and soil, lead testing, raised beds and containers, watering, seed storage and saving, potatoes, compost, and safe use of manure.",
+  "shortDescription": "Realistic yields, fast and calorie crops, soil, water, and seed",
   "type": "guide",
   "category": "food-water",
   "tags": [
@@ -24,7 +24,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-03-16T00:00:00.000Z",
-  "updatedAt": "2026-03-16T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

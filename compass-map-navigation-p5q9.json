@@ -2,8 +2,8 @@
   "id": "p5q9",
   "version": "1.0.0",
   "title": "Compass & Map Navigation",
-  "description": "Teaches reading a baseplate compass, adjusting for magnetic declination, taking and following bearings, and triangulating your position. Covers topographic maps and contour lines, terrain association and pace counting, sun and star navigation, orienteering techniques, and the STOP protocol when lost.",
-  "shortDescription": "Bearings, declination, triangulation, topo maps, and star navigation",
+  "description": "Teaches the parts of a baseplate compass, magnetic declination and where to find the current value, orienting a map, taking and following bearings, back bearings, and fixing your position from two landmarks. Covers reading topographic maps, handrails, catching features, aiming off and pacing, and the STOP steps and signals to use when lost.",
+  "shortDescription": "Bearings, declination, map reading, staying found, and what to do if lost",
   "type": "guide",
   "category": "communication",
   "tags": [
@@ -24,7 +24,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-03-16T00:00:00.000Z",
-  "updatedAt": "2026-03-16T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

@@ -2,15 +2,16 @@
   "id": "y4b2",
   "version": "1.0.0",
   "title": "Emergency Desalination",
-  "description": "Explains why seawater is dangerous to drink and how to build solar, box, and cone stills, distill over a stove or fire, and dig a beach well. Compares manual, solar, and reverse-osmosis desalinators, with realistic output rates, how to test results, and when to look for other water.",
-  "shortDescription": "Solar stills, distillation, and beach wells to make seawater drinkable",
+  "description": "Explains why seawater and brackish water speed up dehydration, and why boiling, bleach, and filters do not remove salt. Gives step-by-step pot distillation (FEMA's method) and a solar still, with honest limits on fuel and yield, plus reverse-osmosis desalinators, catching rain on the coast, and when to get emergency help. Includes a kitchen drill and judgment scenarios.",
+  "shortDescription": "Never drink seawater: distillation, solar stills, and their real limits",
   "type": "guide",
   "category": "food-water",
   "tags": [
     "desalination",
     "salt-water",
     "emergency",
-    "water"
+    "water",
+    "distillation"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -23,7 +24,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

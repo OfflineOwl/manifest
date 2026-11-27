@@ -2,15 +2,17 @@
   "id": "c8f5",
   "version": "1.0.0",
   "title": "Verifying Information",
-  "description": "Explains common emergency misinformation and a hierarchy of trusted sources, then techniques for checking sources, cross-referencing, and verifying images and video. Covers red flags, a checklist before acting, what to do with unverified information, and sources to set up in advance.",
-  "shortDescription": "Rank sources, cross-check claims, and spot fake images and rumors",
+  "description": "A four-question routine (who, when, where, who else) for checking alarming claims before you act on or share them, with the rule that official alerts are acted on first. Covers ranking sources, red flags, recycled and edited images, what to do with unconfirmed reports when you have no internet, and the scams that follow disasters (fake FEMA inspectors, utility workers, contractors, and charities). Includes a trusted-sources checklist, a drill, and practice scenarios.",
+  "shortDescription": "Four checks before you share or act, plus post-disaster scams to refuse",
   "type": "guide",
   "category": "communication",
   "tags": [
     "verification",
     "misinformation",
     "news",
-    "accuracy"
+    "accuracy",
+    "rumors",
+    "scams"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -23,7 +25,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

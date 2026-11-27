@@ -2,15 +2,16 @@
   "id": "r2u9",
   "version": "1.0.0",
   "title": "Post Event Cleanup",
-  "description": "Plain-text reference on danger signs before re-entering, essential PPE, and electrical, water, structural, biological, and chemical hazards. Covers safe lifting, ladder, and tool use, mold prevention and what must be discarded, flood cleanup, documenting damage, and self-care.",
-  "shortDescription": "Re-enter safely, wear the right PPE, and handle mold and flood damage",
+  "description": "Plain-text guide to cleaning up safely after floods and storms: checks before re-entering, protective gear, electrical, gas, and carbon monoxide hazards, and documenting damage for insurance before you clean. Covers the 24 to 48 hour mold window, what to discard, CDC bleach dilutions and never mixing bleach with ammonia, floodwater and wound care, asbestos and lead in older homes, safe lifting and heat, and coping with stress. Includes a documentation drill and judgment scenarios.",
+  "shortDescription": "Re-enter safely, document damage, beat mold, avoid CO and shock",
   "type": "guide",
   "category": "survival",
   "tags": [
     "cleanup",
     "recovery",
     "safety",
-    "post-disaster"
+    "post-disaster",
+    "mold"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -23,7 +24,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

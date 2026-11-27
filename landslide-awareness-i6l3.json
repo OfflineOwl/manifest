@@ -2,13 +2,14 @@
   "id": "i6l3",
   "version": "1.0.0",
   "title": "Landslide Awareness",
-  "description": "Explains landslide and mudflow types and triggers, high-risk areas, and warning signs. Covers what to do when a warning is issued or heavy rain is expected, how to respond indoors, outdoors, or in a vehicle, and safety checks afterward.",
-  "shortDescription": "Mudflow triggers, warning signs, high-risk areas, and how to escape",
+  "description": "What to do in the seconds before a landslide or debris flow reaches you, and how to avoid being there at all. Covers warning sounds and signs, fast versus slow slides, who is at risk, the sharply higher danger below wildfire burn scars, driving in storms, and safety and recovery afterward.",
+  "shortDescription": "Debris flow warning signs, burn-scar risk, and where to go in seconds",
   "type": "guide",
   "category": "survival",
   "tags": [
     "landslide",
     "mudslide",
+    "debris-flow",
     "disaster",
     "safety"
   ],
@@ -23,8 +24,9 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
-  "priority": 50
+  "priority": 50,
+  "timeCritical": true
 }

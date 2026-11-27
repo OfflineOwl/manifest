@@ -2,8 +2,8 @@
   "id": "k0n7",
   "version": "1.0.0",
   "title": "Defensive Driving",
-  "description": "Covers driving during evacuations and through civil unrest or suspicious situations, plus flooded, debris-covered, and damaged roads. Explains when to stay with or leave your vehicle, threshold and ABS braking, evasive steering, and what to keep in the car.",
-  "shortDescription": "Evacuation driving, flooded and damaged roads, and emergency braking",
+  "description": "Driving safely in an emergency using NWS, NHTSA, AAA, and Ready.gov guidance: floodwater, ice and snow, smoke, fog and dust, downed power lines, dark traffic signals, and evacuation traffic. Covers fuel and tire checks before you go, what to do if you break down or get stranded, and how to respond to a threatening driver by getting away and calling 911. Includes a pre-trip checklist, a parked walk-around drill, and practice scenarios.",
+  "shortDescription": "Floodwater, ice, smoke, downed lines, and evacuation traffic",
   "type": "guide",
   "category": "survival",
   "tags": [
@@ -23,7 +23,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

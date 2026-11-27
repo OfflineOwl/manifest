@@ -2,15 +2,18 @@
   "id": "k4n3",
   "version": "1.0.0",
   "title": "Emergency Nutrition Kids",
-  "description": "Covers calorie needs by age, breastfeeding and formula in emergencies, and feeding toddlers, school-age kids, and teens, including picky eaters. Includes hydration and dehydration signs, allergies and diabetes, emotional eating, a three-day sample menu, and a kids' nutrition kit.",
-  "shortDescription": "Calorie needs, infant feeding, and kid-friendly emergency foods by age",
+  "description": "Feeding babies and children safely when food, water, and power are disrupted: breastfeeding, ready-to-feed and powdered formula, safe water, and why formula must never be diluted or homemade. Covers choking hazards in emergency snacks, calorie and fluid needs by age, dehydration signs and oral rehydration, allergies, and a kids' food kit.",
+  "shortDescription": "Infant feeding, safe formula water, choking hazards, and hydration by age",
   "type": "guide",
   "category": "food-water",
   "tags": [
     "nutrition",
     "children",
     "food",
-    "emergency"
+    "emergency",
+    "infant-feeding",
+    "formula",
+    "dehydration"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -23,7 +26,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

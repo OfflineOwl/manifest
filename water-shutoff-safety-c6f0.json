@@ -2,8 +2,8 @@
   "id": "c6f0",
   "version": "1.0.0",
   "title": "Water Shutoff Safety",
-  "description": "Explains main, fixture, and street shutoffs, how to find yours, and how gate, ball, and globe valves work. Covers shutting off and restoring water, burst pipes and unknown leaks, water heater shutdown and using it as an emergency supply, fixture shutoffs, and valve maintenance.",
-  "shortDescription": "Find and close your main valve, handle burst pipes, and drain the heater",
+  "description": "Shows how to find, test, tag, and close your main water valve, what to do in the first minutes of a burst pipe, and why closing the main after an earthquake or main break saves the clean water in your pipes. Covers draining the water heater safely as an emergency supply, restoring water, frozen pipes, fixture shutoffs, and how gas shutoff rules differ from water. Includes a timed drill and judgment scenarios.",
+  "shortDescription": "Find and close the main valve, handle burst pipes, tap the water heater",
   "type": "guide",
   "category": "food-water",
   "tags": [
@@ -23,7 +23,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

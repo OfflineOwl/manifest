@@ -2,15 +2,16 @@
   "id": "a9d1",
   "version": "1.0.0",
   "title": "Hygiene Limited Water",
-  "description": "Prioritizes what to clean when water is short (hands, face, groin and armpits, feet) and explains water-efficient and no-water body washing and hair care. Covers dental care, feminine hygiene, wound and skin care, toilet hygiene, laundry, a hygiene kit, and a daily routine.",
-  "shortDescription": "Sponge baths, no-water cleaning, dental and feminine care, and laundry",
+  "description": "How to stay healthy when wash water is scarce: handwashing first, the low-water method, building a handwashing station, and the limits of hand sanitizer. Covers which water is safe for hands, body, teeth, and wounds, basin washing, foot, dental, and menstrual care, diapers, and the CDC bleach dilutions with the concentration they assume. Includes a practice drill and decision scenarios.",
+  "shortDescription": "Handwashing first, sanitizer limits, basin washing, CDC bleach ratios",
   "type": "guide",
   "category": "food-water",
   "tags": [
     "hygiene",
     "water-conservation",
     "sanitation",
-    "health"
+    "health",
+    "handwashing"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -23,7 +24,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

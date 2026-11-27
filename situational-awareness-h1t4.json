@@ -2,8 +2,8 @@
   "id": "h1t4",
   "version": "1.0.0",
   "title": "Situational Awareness",
-  "description": "Plain-text guide to the Cooper color code, observing people, vehicles, and surroundings, and spotting pre-attack indicators. Covers awareness in cars, stores, and at home, trusting instincts, four practice exercises, family code words, and mental preparation.",
-  "shortDescription": "The Cooper color code, pre-attack indicators, and daily drills",
+  "description": "Plain-text guide to everyday awareness habits: know your exits, notice what is normal and what changed, act on early warning signs, and keep your phone from eating your attention. Explains behavior-based warning signs, how to report concerns, and awareness of hazards during disasters, and presents the Cooper color codes and OODA loop as popular teaching models. Includes an exit-and-memory drill and practice scenarios.",
+  "shortDescription": "Know your exits, notice what changed, and act early",
   "type": "guide",
   "category": "survival",
   "tags": [
@@ -23,7 +23,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

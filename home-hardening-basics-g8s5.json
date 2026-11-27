@@ -2,8 +2,8 @@
   "id": "g8s5",
   "version": "1.0.0",
   "title": "Home Hardening Basics",
-  "description": "Covers reinforcing doors and entry points, locating and labeling utility shutoffs, and hardening for hurricanes, tornadoes, earthquakes, wildfire, and floods. Includes layered deterrence, detection, and delay security, safe room basics, backup power, low-cost quick wins, and an annual checklist.",
-  "shortDescription": "Secure entry points, know utility shutoffs, and prep for local hazards",
+  "description": "Low-cost ways to strengthen a home against both break-ins and weather: long screws and deadbolts for doors, window and sliding-door fixes, lighting and sightlines, and hardening for wind, flood, earthquake, and wildfire. Puts fire escape first and covers utility shutoffs, renters, and a photo or video home inventory. Includes a weekend checklist, a hands-on drill, and practice scenarios.",
+  "shortDescription": "Strengthen doors, windows, and weak points against break-ins and weather",
   "type": "guide",
   "category": "survival",
   "tags": [
@@ -23,7 +23,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

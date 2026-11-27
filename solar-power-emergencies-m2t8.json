@@ -2,8 +2,8 @@
   "id": "m2t8",
   "version": "1.0.0",
   "title": "Solar Power for Emergencies",
-  "description": "Covers choosing and sizing a portable power station and solar panels, panel placement, and battery chemistry comparisons. Explains direct connections and charge controllers, what solar can and can't power, weather effects, maintenance, and typical charging times.",
-  "shortDescription": "Size a power station and panels, pick batteries, and set expectations",
+  "description": "Shows how to work out what a small solar setup will really deliver: daily watt-hour needs, then panel output from peak sun hours and losses, with city figures and a worked example. Covers power stations versus panels and generators, what a kit can and cannot run, panel setup, battery safety, medical-device limits, and why you must never backfeed a house.",
+  "shortDescription": "Size a panel and battery with real numbers; what small solar can and cannot run",
   "type": "guide",
   "category": "shelter",
   "tags": [
@@ -24,7 +24,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-03-16T00:00:00.000Z",
-  "updatedAt": "2026-03-16T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

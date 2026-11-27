@@ -2,8 +2,8 @@
   "id": "z0c7",
   "version": "1.0.0",
   "title": "Sirens Alerts",
-  "description": "Plain-text guide to outdoor sirens, the Emergency Alert System, Wireless Emergency Alerts, and NOAA Weather Radio. Explains common siren patterns, alert categories and phone settings, monthly tests, layering alert sources, and how to respond to tornado, flood, tsunami, and hazmat warnings.",
-  "shortDescription": "What siren tones and phone alerts mean, and how to respond to each",
+  "description": "Plain-text guide to what to do when an outdoor siren or emergency alert sounds: go inside, find out why, act, and don't wait for an all-clear. Explains how outdoor sirens, Wireless Emergency Alerts, the Emergency Alert System, and NOAA Weather Radio with SAME each work and where each one fails, plus watch vs. warning vs. advisory and the right action for tornado, flash flood, tsunami, and chemical alerts. Includes an alert setup checklist, a drill, and practice scenarios.",
+  "shortDescription": "What a siren or phone alert means, what to do, and how to set up alerts",
   "type": "guide",
   "category": "communication",
   "tags": [
@@ -23,8 +23,9 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
-  "priority": 50
+  "priority": 50,
+  "timeCritical": true
 }

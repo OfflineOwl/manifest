@@ -2,15 +2,16 @@
   "id": "s6v3",
   "version": "1.0.0",
   "title": "Community Mutual Aid",
-  "description": "Plain-text reference on building relationships before an emergency, organizing informal or structured mutual aid, and running check-ins and resource sharing during one. Covers caring for vulnerable neighbors, keeping trust and resolving conflicts, working with formal responders, and a checklist.",
-  "shortDescription": "Organize neighbors to share help and supplies when responders are stretched",
+  "description": "Plain-text guide to neighbors helping neighbors: organizing a block in one meeting (contact sheet, map, skills and equipment list, OK/HELP cards, gathering spot), using ready-made programs such as Map Your Neighborhood and CERT, and running paired door-to-door checks in the first hours. Covers including people who are isolated, older or disabled, sharing water, food and generator power fairly and safely, what never to attempt, and what to hand responders when they arrive.",
+  "shortDescription": "Organize your block: check on neighbors, share fairly, include everyone",
   "type": "guide",
   "category": "survival",
   "tags": [
     "community",
     "mutual-aid",
     "neighbors",
-    "cooperation"
+    "cooperation",
+    "cert"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -23,7 +24,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

@@ -2,8 +2,8 @@
   "id": "r4u1",
   "version": "1.0.0",
   "title": "Battery Management",
-  "description": "Compares disposable and rechargeable batteries, recommends standardizing on a few sizes, and covers storage conditions, FIFO rotation, and how many to keep. Includes an inventory sheet, tips for extending life and reviving cold batteries, and safe disposal.",
-  "shortDescription": "Pick standard sizes, store and rotate cells, and keep a battery inventory",
+  "description": "Compares alkaline, lithium, NiMH, and lithium-ion batteries, with storage, shelf-life, and rotation rules and a watt-hour method for estimating runtime. Covers making a phone last through an outage and lithium-ion fire safety: safe charging, warning signs, swollen and water-damaged packs, button-battery emergencies, and disposal.",
+  "shortDescription": "Battery types, storage, runtime math, phone saving, and lithium-ion fire safety",
   "type": "guide",
   "category": "shelter",
   "tags": [
@@ -23,7 +23,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

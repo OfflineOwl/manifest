@@ -2,8 +2,8 @@
   "id": "b3e7",
   "version": "1.0.0",
   "title": "Improvised Water Filters",
-  "description": "Visual guide to building a layered filter from cloth, sand, charcoal, gravel, and rocks, with what each layer does and which containers and charcoal to use. Stresses that filtering alone does not make water safe to drink, and includes quick alternative filters and maintenance tips.",
-  "shortDescription": "Build a layered sand, charcoal, and gravel filter from scrap materials",
+  "description": "Interactive guide to clearing dirty water by settling, straining, and building a layered cloth, sand, and charcoal filter, with a materials checklist and layer diagram. Is blunt that an improvised filter does not remove germs, viruses, chemicals, or salt, and that the water must then be boiled or disinfected. Covers common myths, when to rebuild the filter, a kitchen-table drill, and judgment scenarios.",
+  "shortDescription": "Clear muddy water with cloth and sand, then always boil or disinfect",
   "type": "guide",
   "category": "food-water",
   "tags": [
@@ -16,14 +16,14 @@
     "repo": "https://github.com/offlineowl/content",
     "path": "resource/improvised-water-filters-b3e7",
     "ref": "main",
-    "entryPoint": "index.html",
-    "format": "html"
+    "entryPoint": "index.md",
+    "format": "md"
   },
   "license": "cc-by-sa",
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

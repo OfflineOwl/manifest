@@ -2,8 +2,8 @@
   "id": "b4e1",
   "version": "1.0.0",
   "title": "Information Log",
-  "description": "Plain-text guide to keeping an emergency log: what to record (resources used, contacts, damage, decisions, photos), notebook, structured, and digital formats, and a sample page. Explains how the log supports insurance claims, FEMA applications, and legal needs, with a fill-in template.",
-  "shortDescription": "What to record during a disaster and how to use the log for claims",
+  "description": "Plain-text guide to keeping a written log in an emergency: a four-part entry (time, what, source, action) and the clocks worth running for food safety, medicine doses, and warnings. Covers a medicine page to prevent double doses, documenting damage and expenses for insurance, FEMA, and taxes, logging calls, and backing the log up. Includes ready-to-copy templates, a drill, and practice scenarios.",
+  "shortDescription": "Time, what, source, action: a log for decisions, medicines, and claims",
   "type": "guide",
   "category": "communication",
   "tags": [
@@ -23,7 +23,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

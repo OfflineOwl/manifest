@@ -2,15 +2,19 @@
   "id": "o8r6",
   "version": "1.0.0",
   "title": "Managing Chronic Conditions",
-  "description": "Plain-text reference with preparation and emergency management for diabetes, heart disease and hypertension, asthma and COPD, epilepsy, kidney disease, and mental health conditions. Covers medication rationing, when to seek care, and a medical documentation template.",
-  "shortDescription": "Diabetes, heart disease, asthma, epilepsy, and kidney care without a clinic",
+  "description": "Plain-text plan for keeping diabetes, heart disease, asthma and COPD, kidney failure, epilepsy, and mental health conditions stable when the pharmacy, fridge, and power are gone. Covers the medication list, refills and running low, insulin storage limits without refrigeration, oxygen and powered devices in outages, the dialysis emergency diet, and when to call 911.",
+  "shortDescription": "Medicines, insulin, oxygen, and dialysis when power and pharmacies fail",
   "type": "guide",
   "category": "medical",
   "tags": [
     "chronic",
     "conditions",
     "medication",
-    "health"
+    "health",
+    "diabetes",
+    "insulin",
+    "oxygen",
+    "dialysis"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -23,7 +27,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

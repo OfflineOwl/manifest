@@ -2,8 +2,8 @@
   "id": "h2k1",
   "version": "1.0.0",
   "title": "Foraging Basics",
-  "description": "Starts with universal foraging rules, dangerous lookalikes, and positive identification, then covers wild greens, berries, nuts, and roots. Includes edible plants for six US regions, mushroom warnings, the Universal Edibility Test and its limits, sustainable and legal foraging, and safe beginner plants.",
-  "shortDescription": "Safety rules, positive ID, and wild edibles by US region",
+  "description": "Puts safety first: what to do if someone eats a wild plant or mushroom, the deadly lookalikes (water hemlock, poison hemlock, death camas, death cap), and what positive identification really takes. Explains why the universal edibility test is not reliable, where not to pick, how little food foraging provides, and a short list of hard-to-confuse beginner plants to confirm locally.",
+  "shortDescription": "Poison-first foraging: deadly lookalikes, real ID, beginner plants",
   "type": "guide",
   "category": "food-water",
   "tags": [
@@ -23,7 +23,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

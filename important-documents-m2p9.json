@@ -2,8 +2,8 @@
   "id": "m2p9",
   "version": "1.0.0",
   "title": "Important Documents",
-  "description": "Lists the identity, financial, insurance, medical, and legal documents and emergency contacts to keep on hand. Covers physical storage and digital backups, protecting originals and copies, organizing a document binder and quick-access card, and an annual review.",
-  "shortDescription": "Which papers to keep, how to store and back them up, and a binder setup",
+  "description": "Explains which identity, financial, medical and contact records to gather, following FEMA's Emergency Financial First Aid Kit, and why disaster recovery depends on them. Covers where to keep originals and copies (fire-resistant box, go-bag, safe deposit box, a trusted person, encrypted digital copies), a household inventory, replacing lost documents, and a yearly review.",
+  "shortDescription": "Which papers to gather, where to keep copies, and how to replace them",
   "type": "guide",
   "category": "survival",
   "tags": [
@@ -23,7 +23,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

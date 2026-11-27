@@ -2,8 +2,8 @@
   "id": "i2l9",
   "version": "1.0.0",
   "title": "Personal Safety Deescalation",
-  "description": "Covers situational awareness and body language, warning signs and pre-attack indicators, and what to do and say to de-escalate. Explains creating distance and escaping when that fails, handling verbal confrontations, road rage, and home intrusion, and how self-defense laws vary.",
-  "shortDescription": "Spot escalation early, talk a situation down, and escape if it fails",
+  "description": "How to calm a confrontation long enough to get away: space, open hands, a slow quiet voice, listening, and offering options, based on CISA and crisis-intervention guidance. Covers the signs that it is time to stop talking and leave, common situations such as road rage and disputes in lines, helping someone in a mental health crisis (988), and when to call 911. Includes a rehearsal drill and practice scenarios.",
+  "shortDescription": "Calm a confrontation, know when to stop talking, and get away",
   "type": "guide",
   "category": "survival",
   "tags": [
@@ -23,7 +23,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

@@ -2,15 +2,17 @@
   "id": "n7q5",
   "version": "1.0.0",
   "title": "Off Grid Lighting",
-  "description": "Compares battery, rechargeable, solar, hand-crank, fuel-based, and chemical light sources, plus improvised candles and oil lamps. Covers where to place light, conserving it, battery life estimates, and essential and enhanced lighting kits.",
-  "shortDescription": "Flashlights, lanterns, solar and crank lights, candles, and oil lamps",
+  "description": "Explains why LED flashlights, headlamps, and lanterns come first in an outage and how to plan runtime in lumens, hours, and battery sets. Covers battery and rechargeable safety, where to put light, and the fire and carbon monoxide rules for candles, oil lamps, and fuel lanterns as a last resort. Includes a kit checklist, a lights-out drill, and practice scenarios.",
+  "shortDescription": "LED lights first, runtime planning, and candle and fuel-lamp safety",
   "type": "guide",
   "category": "shelter",
   "tags": [
     "lighting",
     "off-grid",
     "power",
-    "emergency"
+    "emergency",
+    "flashlights",
+    "candles"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -23,7 +25,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

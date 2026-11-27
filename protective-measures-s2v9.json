@@ -2,8 +2,8 @@
   "id": "s2v9",
   "version": "1.0.0",
   "title": "Protective Measures",
-  "description": "Covers immediate actions on hearing a chemical, biological, or radiological warning, quick shelter-in-place setup, and protection specific to each threat. Includes improvised and proper respiratory protection, decontaminating without bringing contamination inside, and what information to monitor.",
-  "shortDescription": "First moves after a CBR warning: shelter, masks, and decontamination",
+  "description": "Overview of protective actions after a chemical, biological, or radiological warning, built on four levers: time, distance, shielding, and keeping contamination off you. Explains what official instructions mean, how to choose when none have arrived, how the three hazards differ, what masks and respirators can and cannot do, and when potassium iodide applies. Includes a kit checklist, a close-up drill, and practice scenarios.",
+  "shortDescription": "CBR first moves, the four levers, and what masks can and cannot do",
   "type": "guide",
   "category": "survival",
   "tags": [
@@ -23,7 +23,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

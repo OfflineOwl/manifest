@@ -2,8 +2,8 @@
   "id": "c9e2",
   "version": "1.0.0",
   "title": "Special Needs Preparedness",
-  "description": "Covers medication, mobility equipment, diet, and cognitive needs for elders, an infant supply kit and feeding, and planning for power-dependent equipment and hearing, vision, mobility, and cognitive disabilities. Includes service animals, evacuating mobility-impaired people, caregiver backup plans, and a documentation packet.",
-  "shortDescription": "Planning for elders, infants, disabilities, and service animals",
+  "description": "Builds an emergency plan around the person: a one-page care sheet, a support network, backup power for medical equipment, and leaving early. Covers mobility, hearing, vision, communication, developmental disabilities, dementia, older adults, and babies (feeding and safe sleep), plus service animal and shelter rights under the ADA and a caregiver backup plan.",
+  "shortDescription": "Plans for disabilities, older adults, babies, and medical equipment",
   "type": "guide",
   "category": "survival",
   "tags": [
@@ -24,7 +24,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-03-16T00:00:00.000Z",
-  "updatedAt": "2026-03-16T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

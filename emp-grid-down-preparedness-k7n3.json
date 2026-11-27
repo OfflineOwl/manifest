@@ -2,8 +2,8 @@
   "id": "k7n3",
   "version": "1.0.0",
   "title": "EMP & Grid-Down Preparedness",
-  "description": "Explains solar and man-made EMPs and what they realistically will and won't do, then shows how to build a Faraday cage from a trash can or ammo can and what to protect first. Covers the cascade of grid failure, living without electricity, a phased plan for the first 72 hours, and maintenance checks.",
-  "shortDescription": "Solar vs. man-made EMPs, Faraday cages, and the first 72 hours without power",
+  "description": "Puts long power outages first: what to do when the power fails, when to call for help, and how to prepare for two weeks without the grid. Explains geomagnetic storms and NOAA's alerts, and what federal sources do and do not know about high-altitude EMP, including vehicle and radio test results and low-cost precautions.",
+  "shortDescription": "Long-outage readiness first; solar storms and EMP explained without hype",
   "type": "guide",
   "category": "survival",
   "tags": [
@@ -11,7 +11,9 @@
     "grid-down",
     "electronics",
     "faraday",
-    "power"
+    "power",
+    "power-outage",
+    "space-weather"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -24,7 +26,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-03-16T00:00:00.000Z",
-  "updatedAt": "2026-03-16T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

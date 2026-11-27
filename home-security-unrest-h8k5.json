@@ -2,8 +2,8 @@
   "id": "h8k5",
   "version": "1.0.0",
   "title": "Home Security Unrest",
-  "description": "Assesses levels of civil unrest and covers hardening entry points, denying visibility, and layered visual, sound, and physical deterrents. Explains monitoring developments, the stay-or-go decision, communicating with family, neighbors, and authorities, and the legal limits on defending your home.",
-  "shortDescription": "Harden entries, deter intruders, and decide whether to stay or go",
+  "description": "What to do when civil unrest is near your home: get everyone inside and away from windows, follow curfews and official instructions, and leave early if a safe route is open. Covers the stay-or-go decision, fire, tear gas drifting in, people at your door, being caught outside or in a car, and working with neighbors. Includes a preparation checklist, a back-door drill, and practice scenarios.",
+  "shortDescription": "Stay inside, away from windows, and know when and how to leave",
   "type": "guide",
   "category": "survival",
   "tags": [
@@ -23,8 +23,9 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
-  "priority": 50
+  "priority": 50,
+  "timeCritical": true
 }

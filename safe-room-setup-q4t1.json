@@ -2,8 +2,8 @@
   "id": "q4t1",
   "version": "1.0.0",
   "title": "Safe Room Setup",
-  "description": "Covers choosing a safe room location, reinforcing doors, windows, and walls, and stocking supplies for weather, security, and shelter-in-place events. Includes communication inside and out, a quick-entry protocol and drills, and ventilation, sanitation, and food for longer stays.",
-  "shortDescription": "Choose and reinforce a room, stock it, and drill a fast entry",
+  "description": "Separates the three rooms people call a safe room: a FEMA storm safe room for tornadoes and hurricanes, a refuge room for a break-in, and a sealed room for a chemical release. Covers FEMA P-320 and ICC 500 criteria, doors, siting, and cost, the best available refuge when you have no safe room, how to choose and use a lockable refuge room, and what to stock. Includes timed drills and practice scenarios.",
+  "shortDescription": "Storm safe rooms, a break-in refuge room, what to stock, and drills",
   "type": "guide",
   "category": "survival",
   "tags": [
@@ -23,7 +23,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

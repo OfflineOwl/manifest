@@ -2,8 +2,8 @@
   "id": "n2q9",
   "version": "1.0.0",
   "title": "Nighttime Safety",
-  "description": "Plain-text guide to the risks of darkness, when to use or avoid light, red light, and moving safely at night. Covers home hazards and security after dark, calming children, challenge-and-password communication, sleep security and wake-up protocols, and medical or evacuation tasks at night.",
-  "shortDescription": "Light discipline, moving in the dark, and security while you sleep",
+  "description": "Plain-text guide to staying safe after dark in an outage or disaster: lighting the route from bed to exit, preventing falls, fire and carbon monoxide risks while you sleep, and sleeping arrangements. Covers getting warnings at night, what to keep by every bed, going out or driving after dark, and what to do about noises outside. Includes bedside and home checklists, a night walk-through drill, and practice scenarios.",
+  "shortDescription": "Light, alarms, and a clear way out: staying safe after dark",
   "type": "guide",
   "category": "survival",
   "tags": [
@@ -23,7 +23,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

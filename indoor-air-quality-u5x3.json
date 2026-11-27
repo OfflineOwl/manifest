@@ -2,12 +2,13 @@
   "id": "u5x3",
   "version": "1.0.0",
   "title": "Indoor Air Quality",
-  "description": "Plain-text reference on indoor carbon monoxide (sources, detectors, symptoms, alarm response), wildfire smoke, chemical shelter-in-place, and mold after water damage. Covers improving ventilation and filtration, a DIY box fan filter, and air quality equipment.",
-  "shortDescription": "Carbon monoxide, smoke, chemical releases, and mold indoors",
+  "description": "Plain-text guide to keeping indoor air safe when you are closed in: carbon monoxide sources, symptoms, alarms, and what to do when one sounds, plus when to close up and when to ventilate. Covers fuel heaters, smoke and clean rooms, chemical shelter-in-place, and preventing and cleaning up moisture and mold.",
+  "shortDescription": "Carbon monoxide, when to close up or air out, smoke, and mold",
   "type": "guide",
   "category": "shelter",
   "tags": [
     "air-quality",
+    "carbon-monoxide",
     "ventilation",
     "indoor",
     "health"
@@ -23,7 +24,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

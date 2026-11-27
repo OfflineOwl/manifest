@@ -2,8 +2,8 @@
   "id": "v2y9",
   "version": "1.0.0",
   "title": "Rainwater Collection",
-  "description": "Shows how to estimate collection from your roof, the parts of a system (catchment, gutters, first-flush diverter, storage, overflow), and how to install one barrel or link several. Covers tarp and improvised collection, treating rainwater to drink, maintenance, legal limits, and winterizing.",
-  "shortDescription": "Size a catchment, build a rain barrel system, and make rainwater drinkable",
+  "description": "Shows how to estimate what a roof can yield, which roof and gutter materials are suitable for drinking water, and how to set up a screened, covered barrel with a first-flush diverter and overflow. Covers tarp collection in an outage, treating rainwater before drinking, mosquito and flood precautions, upkeep, and how collection rules vary by state. Includes a roof-measuring drill and judgment scenarios.",
+  "shortDescription": "Size your catch, set up a barrel, divert first flush, treat before drinking",
   "type": "guide",
   "category": "food-water",
   "tags": [
@@ -23,7 +23,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

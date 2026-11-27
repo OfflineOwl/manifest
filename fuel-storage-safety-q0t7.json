@@ -2,15 +2,17 @@
   "id": "q0t7",
   "version": "1.0.0",
   "title": "Fuel Storage Safety",
-  "description": "Plain-text reference on containers, locations, and quantity limits for liquid fuels, plus specifics for gasoline (stabilizers and rotation), propane tanks, kerosene, and seasoned firewood. Covers safe handling and transport, spill response, fire extinguishers, and local regulations.",
-  "shortDescription": "Store gasoline, diesel, propane, kerosene, and firewood safely",
+  "description": "Plain-text reference on storing gasoline, diesel, kerosene, and propane at home: approved containers, where fuel may and may not be kept, typical fire-code quantity limits, shelf life and rotation, and propane cylinder care. Covers static-safe filling, transport, refueling only a cooled generator, spills, firewood, and when to call 911, with a storage checklist and practice scenarios.",
+  "shortDescription": "Store and handle gasoline, diesel, kerosene, and propane safely",
   "type": "guide",
   "category": "shelter",
   "tags": [
     "fuel",
     "storage",
     "safety",
-    "emergency"
+    "emergency",
+    "gasoline",
+    "propane"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -23,7 +25,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

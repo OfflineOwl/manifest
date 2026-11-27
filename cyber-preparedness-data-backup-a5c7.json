@@ -2,8 +2,8 @@
   "id": "a5c7",
   "version": "1.0.0",
   "title": "Cyber Preparedness & Data Backup",
-  "description": "Covers what to back up and the 3-2-1 rule, encrypted USB drives, offline password management with KeePass, and scanning identity documents securely. Also includes phone hardening, prioritizing device charging, off-grid messaging with Meshtastic, Briar, and two-way radios, and common post-disaster scams.",
-  "shortDescription": "3-2-1 backups, encrypted USBs, KeePass, phone hardening, mesh messaging",
+  "description": "Covers the 3-2-1 backup rule, what to back up, and which copies to keep offline for a disaster. Explains strong passwords, password managers, multifactor authentication, and a recovery plan for losing your phone, then how to spot and report post-disaster scams involving FEMA impostors, contractors, phishing, and fake charities.",
+  "shortDescription": "3-2-1 backups, offline copies, passwords and MFA, and post-disaster scams",
   "type": "guide",
   "category": "communication",
   "tags": [
@@ -12,7 +12,8 @@
     "backup",
     "digital",
     "security",
-    "privacy"
+    "privacy",
+    "scams"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -25,7 +26,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-03-16T00:00:00.000Z",
-  "updatedAt": "2026-03-16T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

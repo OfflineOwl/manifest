@@ -2,15 +2,17 @@
   "id": "z5c3",
   "version": "1.0.0",
   "title": "Message Relay Phones",
-  "description": "Explains which parts of the phone network fail and why texts get through when calls don't, then how to set up an out-of-area contact. Covers internet, radio, and physical message methods, Red Cross Safe and Well and FEMA apps, and a short message format.",
-  "shortDescription": "Texts over calls, out-of-area contacts, and Red Cross Safe and Well",
+  "description": "What to do when calls will not connect: text instead of calling, relay through an out-of-area contact, reach 911 by call, text or satellite SOS, and read whether the network is jammed, down or dark. Covers satellite texting on recent phones as documented by Apple, Google and carriers, battery saving, Wireless Emergency Alerts, paper notes, and Red Cross reunification help, with a practice drill and scenarios.",
+  "shortDescription": "Text first, out-of-area contact, text-to-911, satellite SOS, battery saving",
   "type": "guide",
   "category": "communication",
   "tags": [
     "message",
     "relay",
     "phone",
-    "communication"
+    "communication",
+    "texting",
+    "911"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -23,7 +25,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

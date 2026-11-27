@@ -2,15 +2,16 @@
   "id": "o6r3",
   "version": "1.0.0",
   "title": "Protecting Children Chaos",
-  "description": "Covers keeping children close, identification, and meeting points, then age-appropriate preparation from toddlers to teens. Includes what to say during an emergency, signs of distress, go-bag and comfort items, and extra planning for special-needs children and school plans.",
-  "shortDescription": "Keep kids close and identifiable, and prepare them by age",
+  "description": "How to keep children physically safe and with you in an emergency: one named adult per child, contact cards and a recent photo, a family password, safe-adult and lost-child rules, and staying together in crowds and evacuations. Covers school reunification plans, what to do the moment a child is missing (911, then NCMEC at 1-800-843-5678 in the US), post-disaster hazards children do not see, and what each age can learn.",
+  "shortDescription": "Keep kids safe and with you: ID cards, family password, what to do if one is lost",
   "type": "guide",
   "category": "survival",
   "tags": [
     "children",
     "protection",
     "safety",
-    "family"
+    "family",
+    "reunification"
   ],
   "localContent": {
     "repo": "https://github.com/offlineowl/content",
@@ -23,7 +24,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50

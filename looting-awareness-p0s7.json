@@ -2,8 +2,8 @@
   "id": "p0s7",
   "version": "1.0.0",
   "title": "Looting Awareness",
-  "description": "Explains when looting happens and what gets targeted, then how to make a home look occupied, add physical security, and avoid advertising supplies. Covers deterrence and community watch, what to do if confronted, securing property before evacuation, and legal and insurance considerations.",
-  "shortDescription": "Make your home a poor target, and what to do if looters show up",
+  "description": "Explains what disaster research shows about looting (widely rumored, rarely real after natural disasters) and why fear of it should never delay an evacuation. Covers a ten-minute lockup before leaving, staying safe if you are home, what to do if you find a break-in on return, recovery scams, and a photo or video inventory for insurance. Includes a drill and practice scenarios.",
+  "shortDescription": "Looting rumor versus real risk, a ten-minute lockup, and recovery scams",
   "type": "guide",
   "category": "survival",
   "tags": [
@@ -23,7 +23,7 @@
   "author": "OfflineOwl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50
