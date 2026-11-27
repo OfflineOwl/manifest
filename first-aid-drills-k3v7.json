@@ -1,0 +1,34 @@
+{
+  "id": "k3v7",
+  "version": "1.0.0",
+  "title": "First Aid Drills",
+  "description": "Practice the first minutes of an emergency. Keep CPR pace with a tap pad that times every push against the 100 to 120 a minute range, with or without a guide beat and breaths. Walk through what to do when someone collapses, and test your judgment in scenario drills on collapse, AEDs and severe bleeding, including where a tourniquet goes. Works fully offline; practice only, not a substitute for a hands-on class.",
+  "shortDescription": "Practice CPR pace, collapse response and bleeding control",
+  "type": "tool",
+  "category": "medical",
+  "tags": [
+    "first-aid",
+    "cpr",
+    "aed",
+    "bleeding",
+    "tourniquet",
+    "drills",
+    "interactive",
+    "offline"
+  ],
+  "localContent": {
+    "repo": "https://github.com/offlineowl/content",
+    "path": "resource/first-aid-drills-k3v7",
+    "ref": "main",
+    "entryPoint": "index.html",
+    "format": "html"
+  },
+  "license": "cc-by-sa",
+  "author": "OfflineOwl Contributors",
+  "language": "en",
+  "createdAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "verified": true,
+  "featured": false,
+  "priority": 50
+}
