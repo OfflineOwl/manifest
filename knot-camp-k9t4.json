@@ -1,0 +1,25 @@
+{
+  "id": "k9t4",
+  "version": "1.0.0",
+  "title": "Knot Camp",
+  "description": "Walk around a 3D campsite and learn five essential knots where you'd use them: a square knot on the firewood, a clove hitch on the dock post, a bowline for the hammock, a taut-line hitch on a tent guyline, and two half hitches on the clothesline. Each step zooms in and draws the rope as it moves, with a glowing guide showing where the end goes next. Works fully offline; tracks which knots you've learned.",
+  "shortDescription": "Learn five knots step by step in a 3D campsite",
+  "type": "app",
+  "category": "survival",
+  "tags": ["knots", "rope", "camping", "interactive", "3d", "offline"],
+  "localContent": {
+    "repo": "https://github.com/offlineowl/content",
+    "path": "resource/knot-camp-k9t4",
+    "ref": "main",
+    "entryPoint": "index.html",
+    "format": "html"
+  },
+  "license": "cc-by-sa",
+  "author": "OfflineOwl Contributors",
+  "language": "en",
+  "createdAt": "2026-11-25T00:00:00.000Z",
+  "updatedAt": "2026-11-25T00:00:00.000Z",
+  "verified": true,
+  "featured": true,
+  "priority": 60
+}
