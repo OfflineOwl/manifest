@@ -1,7 +1,7 @@
 {
   "id": "w5z4",
   "version": "1.0.0",
-  "title": "Water Storage Rotation",
+  "title": "Water Storage & Rotation",
   "description": "Plain-text guide to storing at least 1 gallon per person per day for 3 days to 2 weeks, choosing and sanitizing containers, and treating well water. Covers storage conditions, 6-month rotation for self-filled water, and filling extra containers before a storm.",
   "shortDescription": "1 gallon per person per day, safe containers, sanitizing, 6-month rotation",
   "type": "guide",
@@ -16,8 +16,8 @@
     "repo": "https://github.com/offlineowl/content",
     "path": "resource/water-storage-rotation-w5z4",
     "ref": "main",
-    "entryPoint": "index.txt",
-    "format": "txt"
+    "entryPoint": "index.md",
+    "format": "md"
   },
   "license": "cc-by-sa",
   "author": "OfflineOwl Contributors",

@@ -1,7 +1,7 @@
 {
   "id": "a0d7",
   "version": "1.0.0",
-  "title": "Signal Flags Whistles",
+  "title": "Signal Flags & Whistles",
   "description": "Plain-text guide to being found when you are lost or stranded: three of anything as the distress signal, whistle and light patterns, SOS, and how to aim a signal mirror. Gives the five FAA ground-to-air symbols and the body signals aircraft crews recognize (one waving arm means all OK), with fire and flare cautions, a pocket kit list, a practice drill and scenarios.",
   "shortDescription": "Distress signals rescuers recognize: whistle, mirror, SOS, ground-to-air",
   "type": "guide",
@@ -18,8 +18,8 @@
     "repo": "https://github.com/offlineowl/content",
     "path": "resource/signal-flags-whistles-a0d7",
     "ref": "main",
-    "entryPoint": "index.txt",
-    "format": "txt"
+    "entryPoint": "index.md",
+    "format": "md"
   },
   "license": "cc-by-sa",
   "author": "OfflineOwl Contributors",

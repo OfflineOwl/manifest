@@ -1,7 +1,7 @@
 {
   "id": "g9j6",
   "version": "1.0.0",
-  "title": "Food Safety No Fridge",
+  "title": "Food Safety Without Refrigeration",
   "description": "Plain-text guide to keeping food safe in a power outage: fridge and freezer safe times, the 40°F threshold, coolers and dry ice, and FoodSafety.gov keep-or-discard lists. Covers refreezing, food that touched floodwater, refrigerated medicines, and cooking temperatures.",
   "shortDescription": "4-hour fridge and 24/48-hour freezer rules, and what to keep or toss",
   "type": "guide",
@@ -16,8 +16,8 @@
     "repo": "https://github.com/offlineowl/content",
     "path": "resource/food-safety-no-fridge-g9j6",
     "ref": "main",
-    "entryPoint": "index.txt",
-    "format": "txt"
+    "entryPoint": "index.md",
+    "format": "md"
   },
   "license": "cc-by-sa",
   "author": "OfflineOwl Contributors",

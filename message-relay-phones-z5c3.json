@@ -1,7 +1,7 @@
 {
   "id": "z5c3",
   "version": "1.0.0",
-  "title": "Message Relay Phones",
+  "title": "Message Relay When Phones Are Down",
   "description": "What to do when calls will not connect: text instead of calling, relay through an out-of-area contact, reach 911 by call, text or satellite SOS, and read whether the network is jammed, down or dark. Covers satellite texting on recent phones as documented by Apple, Google and carriers, battery saving, Wireless Emergency Alerts, paper notes, and Red Cross reunification help, with a practice drill and scenarios.",
   "shortDescription": "Text first, out-of-area contact, text-to-911, satellite SOS, battery saving",
   "type": "guide",

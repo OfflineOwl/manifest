@@ -1,0 +1,34 @@
+{
+  "id": "f7k3",
+  "version": "1.0.0",
+  "title": "Cold Check",
+  "description": "How dangerous is the cold, and what do you do when someone gets too cold? A wind chill calculator in °F or °C gives the frostbite risk and how fast bare skin can freeze, with a table for estimating wind when there is no forecast. A first aid tree puts CPR and severe hypothermia first, then the danger signs, then frostbite, from CDC, NWS and Environment Canada, with a practice drill. Works fully offline.",
+  "shortDescription": "Wind chill, how fast skin freezes, and first aid for hypothermia and frostbite",
+  "type": "tool",
+  "category": "survival",
+  "tags": [
+    "cold",
+    "wind-chill",
+    "frostbite",
+    "hypothermia",
+    "winter",
+    "first-aid",
+    "interactive",
+    "offline"
+  ],
+  "localContent": {
+    "repo": "https://github.com/offlineowl/content",
+    "path": "resource/cold-check-f7k3",
+    "ref": "main",
+    "entryPoint": "index.html",
+    "format": "html"
+  },
+  "license": "cc-by-sa",
+  "author": "OfflineOwl Contributors",
+  "language": "en",
+  "createdAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "verified": true,
+  "featured": false,
+  "priority": 50
+}

@@ -6,7 +6,10 @@
   "shortDescription": "FEMA winter storm shelter-in-place guidance",
   "type": "document",
   "category": "shelter",
-  "categories": ["shelter", "survival"],
+  "categories": [
+    "shelter",
+    "survival"
+  ],
   "tags": [
     "fema",
     "winter",
@@ -20,10 +23,6 @@
   "download": {
     "url": "https://www.fema.gov/sites/default/files/documents/fema_shelter-in-place_guidance-winterstorm.pdf",
     "size": 800000,
-    "checksum": {
-      "algorithm": "sha256",
-      "value": "external-fema-document"
-    },
     "format": "pdf"
   },
   "license": "public-domain",
@@ -32,7 +31,7 @@
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
   "updatedAt": "2026-01-31T00:00:00.000Z",
-  "verified": true,
+  "verified": false,
   "featured": false,
   "priority": 70,
   "metadata": {

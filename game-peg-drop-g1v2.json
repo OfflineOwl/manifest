@@ -1,20 +1,25 @@
 {
-  "id": "game-peg-drop-g1v2",
+  "id": "g1v2",
   "version": "1.0.0",
   "title": "Peg Popper",
   "description": "Aim and shoot balls at pegs in this physics-based puzzle game! Clear all orange pegs to win. Catch the ball in the bucket for a free ball. Collect power-ups for bonus points.",
+  "shortDescription": "Physics-based peg-clearing arcade game",
   "type": "game",
   "category": "entertainment",
   "tags": ["game", "puzzle", "physics", "arcade", "offline"],
-  "author": "OfflineOwl Contributors",
-  "license": "CC-BY-SA",
-  "language": "en",
-  "verified": true,
-  "featured": false,
-  "isFirstParty": true,
   "localContent": {
-    "path": "game-peg-drop-g1v2",
+    "repo": "https://github.com/offlineowl/content",
+    "path": "resource/game-peg-drop-g1v2",
+    "ref": "main",
     "entryPoint": "index.html",
     "format": "html"
-  }
+  },
+  "license": "cc-by-sa",
+  "author": "OfflineOwl Contributors",
+  "language": "en",
+  "createdAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "verified": true,
+  "featured": false,
+  "priority": 50
 }

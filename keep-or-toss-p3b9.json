@@ -1,0 +1,34 @@
+{
+  "id": "p3b9",
+  "version": "1.0.0",
+  "title": "Keep or Toss",
+  "description": "After a power outage, find out which food in your refrigerator and freezer is still safe. A short decision tree asks about floodwater and fire first, then goes by the thermometer or by hours without power, and ends in what to keep, refreeze or throw out. Food-by-food tables follow the FoodSafety.gov and USDA charts, with steps for while the power is out, a checklist for the next outage and practice scenarios. Works fully offline.",
+  "shortDescription": "What to keep, refreeze or throw out after a power outage",
+  "type": "tool",
+  "category": "food-water",
+  "tags": [
+    "food-safety",
+    "power-outage",
+    "refrigeration",
+    "freezer",
+    "flood",
+    "decision",
+    "interactive",
+    "offline"
+  ],
+  "localContent": {
+    "repo": "https://github.com/offlineowl/content",
+    "path": "resource/keep-or-toss-p3b9",
+    "ref": "main",
+    "entryPoint": "index.html",
+    "format": "html"
+  },
+  "license": "cc-by-sa",
+  "author": "OfflineOwl Contributors",
+  "language": "en",
+  "createdAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "verified": true,
+  "featured": false,
+  "priority": 50
+}

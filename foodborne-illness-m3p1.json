@@ -16,8 +16,8 @@
     "repo": "https://github.com/offlineowl/content",
     "path": "resource/foodborne-illness-m3p1",
     "ref": "main",
-    "entryPoint": "index.txt",
-    "format": "txt"
+    "entryPoint": "index.md",
+    "format": "md"
   },
   "license": "cc-by-sa",
   "author": "OfflineOwl Contributors",

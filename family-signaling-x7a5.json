@@ -17,8 +17,8 @@
     "repo": "https://github.com/offlineowl/content",
     "path": "resource/family-signaling-x7a5",
     "ref": "main",
-    "entryPoint": "index.txt",
-    "format": "txt"
+    "entryPoint": "index.md",
+    "format": "md"
   },
   "license": "cc-by-sa",
   "author": "OfflineOwl Contributors",

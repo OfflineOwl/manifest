@@ -18,8 +18,8 @@
     "repo": "https://github.com/offlineowl/content",
     "path": "resource/fuel-storage-safety-q0t7",
     "ref": "main",
-    "entryPoint": "index.txt",
-    "format": "txt"
+    "entryPoint": "index.md",
+    "format": "md"
   },
   "license": "cc-by-sa",
   "author": "OfflineOwl Contributors",

@@ -1,0 +1,34 @@
+{
+  "id": "w5t2",
+  "version": "1.0.0",
+  "title": "Make Water Safe",
+  "description": "Make tap or found water safe to drink in an emergency. A short decision tree checks official advisories and signs of fuel or chemicals first, then picks the best way to kill germs with what you have: boiling, plain bleach, water tablets, iodine, a filter or sunlight. A bleach calculator gives the dose for any container in drops, milliliters or teaspoons from CDC's table, with a practice drill. Works fully offline.",
+  "shortDescription": "Boil, bleach or find other water, and the bleach dose for any container",
+  "type": "tool",
+  "category": "food-water",
+  "tags": [
+    "water",
+    "purification",
+    "bleach",
+    "boil-water",
+    "drinking-water",
+    "decision",
+    "interactive",
+    "offline"
+  ],
+  "localContent": {
+    "repo": "https://github.com/offlineowl/content",
+    "path": "resource/make-water-safe-w5t2",
+    "ref": "main",
+    "entryPoint": "index.html",
+    "format": "html"
+  },
+  "license": "cc-by-sa",
+  "author": "OfflineOwl Contributors",
+  "language": "en",
+  "createdAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "verified": true,
+  "featured": false,
+  "priority": 50
+}

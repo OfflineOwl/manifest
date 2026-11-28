@@ -1,7 +1,7 @@
 {
   "id": "r2u9",
   "version": "1.0.0",
-  "title": "Post Event Cleanup",
+  "title": "Post-Event Cleanup Safety",
   "description": "Plain-text guide to cleaning up safely after floods and storms: checks before re-entering, protective gear, electrical, gas, and carbon monoxide hazards, and documenting damage for insurance before you clean. Covers the 24 to 48 hour mold window, what to discard, CDC bleach dilutions and never mixing bleach with ammonia, floodwater and wound care, asbestos and lead in older homes, safe lifting and heat, and coping with stress. Includes a documentation drill and judgment scenarios.",
   "shortDescription": "Re-enter safely, document damage, beat mold, avoid CO and shock",
   "type": "guide",
@@ -17,8 +17,8 @@
     "repo": "https://github.com/offlineowl/content",
     "path": "resource/post-event-cleanup-r2u9",
     "ref": "main",
-    "entryPoint": "index.txt",
-    "format": "txt"
+    "entryPoint": "index.md",
+    "format": "md"
   },
   "license": "cc-by-sa",
   "author": "OfflineOwl Contributors",

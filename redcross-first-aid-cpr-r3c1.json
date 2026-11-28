@@ -6,7 +6,10 @@
   "shortDescription": "Complete first aid and CPR reference guide",
   "type": "document",
   "category": "medical",
-  "categories": ["medical", "reference"],
+  "categories": [
+    "medical",
+    "reference"
+  ],
   "tags": [
     "red-cross",
     "first-aid",
@@ -20,10 +23,6 @@
   "download": {
     "url": "https://cdn.redcross.ca/prodmedia/crc/azure/documents/first-aid-program-2025/comprehensive_guide_fa_cpr_en.pdf",
     "size": 5000000,
-    "checksum": {
-      "algorithm": "sha256",
-      "value": "external-redcross-document"
-    },
     "format": "pdf"
   },
   "license": "custom",
@@ -33,7 +32,7 @@
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
   "updatedAt": "2026-11-26T00:00:00.000Z",
-  "verified": true,
+  "verified": false,
   "featured": true,
   "priority": 95,
   "metadata": {

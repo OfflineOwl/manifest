@@ -20,8 +20,8 @@
     "repo": "https://github.com/offlineowl/content",
     "path": "resource/managing-chronic-conditions-o8r6",
     "ref": "main",
-    "entryPoint": "index.txt",
-    "format": "txt"
+    "entryPoint": "index.md",
+    "format": "md"
   },
   "license": "cc-by-sa",
   "author": "OfflineOwl Contributors",

@@ -1,20 +1,25 @@
 {
-  "id": "game-gems-g2w3",
+  "id": "g2w3",
   "version": "1.0.0",
   "title": "Gem Crush",
   "description": "Match 3 or more gems by swapping adjacent pieces! Create combos for bonus points. Reach the target score before running out of moves. Progress through increasingly challenging levels.",
+  "shortDescription": "Swap and match-3 gem puzzle game",
   "type": "game",
   "category": "entertainment",
   "tags": ["game", "puzzle", "match-3", "strategy", "offline"],
-  "author": "OfflineOwl Contributors",
-  "license": "CC-BY-SA",
-  "language": "en",
-  "verified": true,
-  "featured": false,
-  "isFirstParty": true,
   "localContent": {
-    "path": "game-gems-g2w3",
+    "repo": "https://github.com/offlineowl/content",
+    "path": "resource/game-gems-g2w3",
+    "ref": "main",
     "entryPoint": "index.html",
     "format": "html"
-  }
+  },
+  "license": "cc-by-sa",
+  "author": "OfflineOwl Contributors",
+  "language": "en",
+  "createdAt": "2026-01-31T00:00:00.000Z",
+  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "verified": true,
+  "featured": false,
+  "priority": 50
 }

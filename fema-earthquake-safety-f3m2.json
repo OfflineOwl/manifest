@@ -6,7 +6,10 @@
   "shortDescription": "Official FEMA earthquake preparedness checklist",
   "type": "document",
   "category": "survival",
-  "categories": ["survival", "reference"],
+  "categories": [
+    "survival",
+    "reference"
+  ],
   "tags": [
     "fema",
     "earthquake",
@@ -19,10 +22,6 @@
   "download": {
     "url": "https://www.fema.gov/sites/default/files/documents/fema_b-526-eq-safety-checklist.pdf",
     "size": 500000,
-    "checksum": {
-      "algorithm": "sha256",
-      "value": "external-fema-document"
-    },
     "format": "pdf"
   },
   "license": "public-domain",
@@ -31,7 +30,7 @@
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
   "updatedAt": "2026-01-31T00:00:00.000Z",
-  "verified": true,
+  "verified": false,
   "featured": false,
   "priority": 75,
   "metadata": {
