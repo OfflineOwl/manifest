@@ -2,7 +2,7 @@
   "id": "n6q3",
   "version": "1.0.0",
   "title": "Household Skills",
-  "description": "The practical skills worth learning before an emergency, each in a short form with a pointer to the full OfflineOwl guide: shutting off water, electricity and gas (and when not to), resetting a breaker, using a fire extinguisher with PASS, putting out a pan or oven fire, changing a tire safely, the first aid basics, cooking without power, and washing dishes and laundry by hand. Includes a shutoff drill, practice scenarios and a quick-reference card.",
+  "description": "The practical skills worth learning before an emergency, each in a short form with a pointer to the full Offline Owl guide: shutting off water, electricity and gas (and when not to), resetting a breaker, using a fire extinguisher with PASS, putting out a pan or oven fire, changing a tire safely, the first aid basics, cooking without power, and washing dishes and laundry by hand. Includes a shutoff drill, practice scenarios and a quick-reference card.",
   "shortDescription": "Shutoffs, extinguisher PASS, pan fires, tire change, hand-washing dishes",
   "type": "guide",
   "category": "reference",
@@ -21,7 +21,7 @@
     "format": "md"
   },
   "license": "cc-by-sa",
-  "author": "OfflineOwl Contributors",
+  "author": "Offline Owl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
   "updatedAt": "2026-11-27T00:00:00.000Z",

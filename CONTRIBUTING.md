@@ -1,6 +1,6 @@
-# Contributing to the OfflineOwl Manifest
+# Contributing to the Offline Owl Manifest
 
-Thank you for your interest in contributing to the OfflineOwl content manifest!
+Thank you for your interest in contributing to the Offline Owl content manifest!
 
 ## Important: Two Repositories
 
@@ -218,11 +218,11 @@ You can create your own manifest by:
 2. Modify `registry.json` with your manifest's metadata
 3. Add your content items
 4. Host your repository (GitHub, GitLab, etc.)
-5. Users can add your manifest URL in OfflineOwl
+5. Users can add your manifest URL in Offline Owl
 
 ### Registry Types
 
-- `official` - Maintained by OfflineOwl team
+- `official` - Maintained by Offline Owl team
 - `verified` - Community registry that's been reviewed
 - `community` - Public community registry
 - `personal` - Private/personal registry

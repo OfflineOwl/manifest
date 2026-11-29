@@ -1,8 +1,8 @@
-# OfflineOwl Official Manifest
+# Offline Owl Official Manifest
 
-The official content manifest for [OfflineOwl](https://offlineowl.com) - your offline survival and preparedness companion.
+The official content manifest for [Offline Owl](https://offlineowl.com) - your offline survival and preparedness companion.
 
-**This repository contains only metadata** (JSON index files). Actual content is hosted externally or in the [OfflineOwl Content](https://github.com/offlineowl/content) repository.
+**This repository contains only metadata** (JSON index files). Actual content is hosted externally or in the [Offline Owl Content](https://github.com/offlineowl/content) repository.
 
 ## Structure
 
@@ -63,7 +63,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines.
 
 ## Using This Manifest
 
-Add this manifest to your OfflineOwl app:
+Add this manifest to your Offline Owl app:
 
 ```
 https://github.com/offlineowl/manifest

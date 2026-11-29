@@ -1,14 +1,14 @@
 {
   "id": "offlineowl-official",
-  "name": "OfflineOwl Official Registry",
-  "description": "The official curated registry of survival, preparedness, and offline content maintained by the OfflineOwl team.",
+  "name": "Offline Owl Official Registry",
+  "description": "The official curated registry of survival, preparedness, and offline content maintained by the Offline Owl team.",
   "version": "1.0.0",
   "type": "official",
   "homepage": "https://offlineowl.com",
   "repository": "https://github.com/offlineowl/manifest",
   "maintainers": [
     {
-      "name": "OfflineOwl Team",
+      "name": "Offline Owl Team",
       "email": "registry@offlineowl.com",
       "url": "https://offlineowl.com"
     }
