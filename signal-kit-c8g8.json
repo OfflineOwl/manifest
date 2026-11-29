@@ -1,0 +1,34 @@
+{
+  "id": "c8g8",
+  "version": "1.0.0",
+  "title": "Signal Kit",
+  "description": "Signal for help when your phone has no service. Turn your screen into a full-screen SOS light with optional sound, type any message and play it as Morse code, practice naming letters by ear, and learn the five ground-to-air symbols searchers in aircraft look for, with a scenario drill and a card to copy into your kit. Works fully offline.",
+  "shortDescription": "Flash SOS, learn Morse code and lay out ground-to-air signals",
+  "type": "tool",
+  "category": "communication",
+  "tags": [
+    "signaling",
+    "sos",
+    "morse-code",
+    "distress",
+    "ground-to-air",
+    "search-and-rescue",
+    "interactive",
+    "offline"
+  ],
+  "localContent": {
+    "repo": "https://github.com/offlineowl/content",
+    "path": "resource/signal-kit-c8g8",
+    "ref": "main",
+    "entryPoint": "index.html",
+    "format": "html"
+  },
+  "license": "cc-by-sa",
+  "author": "Offline Owl Contributors",
+  "language": "en",
+  "createdAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29T00:00:00.000Z",
+  "verified": true,
+  "featured": false,
+  "priority": 50
+}
