@@ -1,0 +1,34 @@
+{
+  "id": "u3k8",
+  "version": "1.0.0",
+  "title": "Go-Bag Builder",
+  "description": "Plan a go-bag for everyone in the household. Enter who lives there and whether you'd leave by car or on foot, and it works out how many bags to pack, who carries each one, and how much the 3-day water supply weighs. A packing checklist from Ready.gov and the American Red Cross covers every bag, the shared kit, babies, pets and medical needs, with an upkeep list and a practice drill. Works fully offline.",
+  "shortDescription": "Plan, pack and keep a go-bag ready for everyone in your household",
+  "type": "tool",
+  "category": "survival",
+  "tags": [
+    "go-bag",
+    "evacuation",
+    "emergency-kit",
+    "checklist",
+    "water",
+    "pets",
+    "interactive",
+    "offline"
+  ],
+  "localContent": {
+    "repo": "https://github.com/offlineowl/content",
+    "path": "resource/go-bag-builder-u3k8",
+    "ref": "main",
+    "entryPoint": "index.html",
+    "format": "html"
+  },
+  "license": "cc-by-sa",
+  "author": "Offline Owl Contributors",
+  "language": "en",
+  "createdAt": "2026-12-05T00:00:00.000Z",
+  "updatedAt": "2026-12-05T00:00:00.000Z",
+  "verified": true,
+  "featured": false,
+  "priority": 50
+}
