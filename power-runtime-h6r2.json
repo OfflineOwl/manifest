@@ -1,0 +1,34 @@
+{
+  "id": "h6r2",
+  "version": "1.0.0",
+  "title": "Power Runtime",
+  "description": "How long will a power station or power bank run a CPAP, a fridge or anything else? A calculator takes its watt-hours, the charge left and the device's watts, counts what the inverter loses and rounds down, then shows what the same charge would do for phones, a lantern, a laptop, a fridge or a heater. Steps to stretch the charge and recharge it safely, a plan for power-dependent medical devices from the FDA and Ready.gov, and a practice drill. Works fully offline.",
+  "shortDescription": "How long a power station or power bank runs a CPAP, a fridge or anything else",
+  "type": "tool",
+  "category": "shelter",
+  "tags": [
+    "power-outage",
+    "power-station",
+    "battery",
+    "cpap",
+    "refrigerator",
+    "medical-devices",
+    "interactive",
+    "offline"
+  ],
+  "localContent": {
+    "repo": "https://github.com/offlineowl/content",
+    "path": "resource/power-runtime-h6r2",
+    "ref": "main",
+    "entryPoint": "index.html",
+    "format": "html"
+  },
+  "license": "cc-by-sa",
+  "author": "Offline Owl Contributors",
+  "language": "en",
+  "createdAt": "2026-12-05T00:00:00.000Z",
+  "updatedAt": "2026-12-05T00:00:00.000Z",
+  "verified": true,
+  "featured": false,
+  "priority": 50
+}
