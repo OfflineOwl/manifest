@@ -1,0 +1,35 @@
+{
+  "id": "a9a5",
+  "version": "1.0.0",
+  "title": "Block Plan",
+  "description": "A neighborhood plan for a handful of households on one block. Before a disaster, record who has which skills and equipment, which neighbors asked to be checked first, and where everyone gathers, then copy the one-page block sheet and first-hour card onto paper. After one, follow the nine first-hour steps from Washington State's Map Your Neighborhood program, fill the jobs a small group needs, and work through a door-to-door check that puts your own safety first and says what to leave for firefighters and utility crews. The plan is saved only on the device and is not backed up. Works fully offline.",
+  "shortDescription": "Plan your block's first hour after a disaster, then check every door",
+  "type": "tool",
+  "category": "communication",
+  "tags": [
+    "neighbors",
+    "mutual-aid",
+    "community",
+    "map-your-neighborhood",
+    "cert",
+    "first-hour",
+    "planning",
+    "interactive",
+    "offline"
+  ],
+  "localContent": {
+    "repo": "https://github.com/offlineowl/content",
+    "path": "resource/block-plan-a9a5",
+    "ref": "main",
+    "entryPoint": "index.html",
+    "format": "html"
+  },
+  "license": "cc-by-sa",
+  "author": "Offline Owl Contributors",
+  "language": "en",
+  "createdAt": "2026-12-11T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
+  "verified": true,
+  "featured": false,
+  "priority": 50
+}
