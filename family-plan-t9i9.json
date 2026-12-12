@@ -1,0 +1,34 @@
+{
+  "id": "t9i9",
+  "version": "1.0.0",
+  "title": "Family Plan",
+  "description": "Put your household's emergency plan on paper in about twenty minutes. Type in the people and pets you live with, phone numbers, an out-of-town contact, the four meeting places FEMA's plan calls for, school, work and care contacts, and any medical notes a helper would need. You get a wallet card for each person and one household sheet, laid out to copy by hand or screenshot, and it keeps track of which copies are on paper. A person's medical notes stay on their own card unless you choose otherwise. Everything is kept on your device and works fully offline.",
+  "shortDescription": "Your household's emergency plan on paper: a card for every wallet",
+  "type": "tool",
+  "category": "communication",
+  "tags": [
+    "family-plan",
+    "emergency-contacts",
+    "communication-plan",
+    "meeting-places",
+    "wallet-card",
+    "checklist",
+    "interactive",
+    "offline"
+  ],
+  "localContent": {
+    "repo": "https://github.com/offlineowl/content",
+    "path": "resource/family-plan-t9i9",
+    "ref": "main",
+    "entryPoint": "index.html",
+    "format": "html"
+  },
+  "license": "cc-by-sa",
+  "author": "Offline Owl Contributors",
+  "language": "en",
+  "createdAt": "2026-12-11T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
+  "verified": true,
+  "featured": false,
+  "priority": 50
+}
