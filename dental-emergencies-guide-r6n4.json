@@ -1,6 +1,6 @@
 {
   "id": "r6n4",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "Dental Emergencies",
   "description": "Step-by-step handling of a knocked-out tooth (replant it or keep it in milk, never dry), the red flags that mean an emergency room instead of a dentist, and safe label limits for over-the-counter pain relief. Also covers broken teeth, toothache, abscesses, lost fillings and crowns, a dental kit, and why leftover antibiotics, clove oil, and home extractions are the wrong move.",
   "shortDescription": "Knocked-out teeth, abscess red flags, and safe pain relief until a dentist",
@@ -24,7 +24,7 @@
   "author": "Offline Owl Contributors",
   "language": "en",
   "createdAt": "2026-03-16T00:00:00.000Z",
-  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50,

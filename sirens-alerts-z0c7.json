@@ -1,6 +1,6 @@
 {
   "id": "z0c7",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "Sirens & Alert Systems",
   "description": "Plain-text guide to what to do when an outdoor siren or emergency alert sounds: go inside, find out why, act, and don't wait for an all-clear. Explains how outdoor sirens, Wireless Emergency Alerts, the Emergency Alert System, and NOAA Weather Radio with SAME each work and where each one fails, plus watch vs. warning vs. advisory and the right action for tornado, flash flood, tsunami, and chemical alerts. Includes an alert setup checklist, a drill, and practice scenarios.",
   "shortDescription": "What a siren or phone alert means, what to do, and how to set up alerts",
@@ -23,7 +23,7 @@
   "author": "Offline Owl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50,

@@ -1,6 +1,6 @@
 {
   "id": "d9p3",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "Shelter-in-Place",
   "description": "Plain-text reference for sheltering in place, starting with which room to use: a sealed room above ground for chemical releases, the basement or center for radiation, and the lowest floor for tornadoes. Covers sealing steps and time limits, hurricanes and storms, Run-Hide-Fight, communication, supplies, when to come out, and special needs.",
   "shortDescription": "Right room by threat: chemical up and sealed, radiation down, tornado lowest",
@@ -23,7 +23,7 @@
   "author": "Offline Owl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50,

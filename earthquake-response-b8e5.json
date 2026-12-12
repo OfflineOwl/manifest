@@ -1,6 +1,6 @@
 {
   "id": "b8e5",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "Earthquake Response",
   "description": "How to Drop, Cover, and Hold On, and how to adapt it in bed, in a wheelchair, outdoors, or driving, plus why the doorway and \"triangle of life\" advice is wrong. Covers gas leaks, unsafe buildings, aftershocks, tsunami risk on the coast, and preparing your home.",
   "shortDescription": "Drop, Cover, Hold On; why doorways and the triangle of life fail; gas, tsunamis",
@@ -23,7 +23,7 @@
   "author": "Offline Owl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50,

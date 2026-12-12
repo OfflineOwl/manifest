@@ -1,6 +1,6 @@
 {
   "id": "j0m7",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "Volcanic Ash",
   "description": "Plain-text guide to ashfall based on USGS and IVHHN guidance: sheltering indoors, which masks work (and why wetting a cloth does not), eye protection and contact lenses, roof loading and when clearing a roof is too dangerous, and driving only in an emergency. Covers water supplies, pets and livestock, and cleanup without soaking, dry sweeping, or washing ash into drains.",
   "shortDescription": "Shelter, masks, eyes, roof loads, driving, water, and cleanup in ashfall",
@@ -23,7 +23,7 @@
   "author": "Offline Owl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50,

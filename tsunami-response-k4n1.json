@@ -1,6 +1,6 @@
 {
   "id": "k4n1",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "Tsunami Response",
   "description": "Explains the natural warnings (a strong or long earthquake, the ocean draining or rising, a roar) that mean leave now, and NOAA's alert levels. Covers where to go, what to do if caught in water, a building, or a boat, and why to stay away until officials say it's safe.",
   "shortDescription": "Natural warnings, reaching high ground fast, and why later waves can be worse",
@@ -23,7 +23,7 @@
   "author": "Offline Owl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50,

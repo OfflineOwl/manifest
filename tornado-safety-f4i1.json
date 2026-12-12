@@ -1,6 +1,6 @@
 {
   "id": "f4i1",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "Tornado Safety",
   "description": "What to do the moment a tornado warning is issued: the safest shelter in homes, high-rises, schools, mobile homes, and vehicles, and why overpasses are deadly. Covers watches vs. warnings, natural warning signs, and hazards after the storm such as downed lines, gas leaks, and carbon monoxide.",
   "shortDescription": "Shelter on a warning: best spots by building, in vehicles, and after the storm",
@@ -23,7 +23,7 @@
   "author": "Offline Owl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50,

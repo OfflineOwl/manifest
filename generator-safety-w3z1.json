@@ -1,6 +1,6 @@
 {
   "id": "w3z1",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "Generator Safety",
   "description": "Carbon monoxide is the main danger: where to place a generator, why open doors don't make indoor use safe, CO alarms, and what to do if one sounds or someone feels sick. Covers backfeeding and transfer switches, extension cords, refueling, and load management.",
   "shortDescription": "Outdoors 20+ ft from the house, CO alarms and symptoms, and never backfeeding",
@@ -23,7 +23,7 @@
   "author": "Offline Owl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50,

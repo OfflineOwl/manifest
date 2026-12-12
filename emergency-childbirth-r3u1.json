@@ -1,6 +1,6 @@
 {
   "id": "r3u1",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "Emergency Childbirth",
   "description": "Plain-text guide to an unplanned birth before help arrives: calling for help, supporting the delivery, drying and warming the baby, breathing for a newborn who isn't breathing, cord care, the placenta, and warning signs for mother and baby.",
   "shortDescription": "Unplanned birth: delivery, a newborn who isn't breathing, cord, bleeding",
@@ -23,7 +23,7 @@
   "author": "Offline Owl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50,

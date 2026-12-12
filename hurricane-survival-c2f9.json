@@ -1,6 +1,6 @@
 {
   "id": "c2f9",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "Hurricane Survival",
   "description": "Explains watches and warnings, the Saffir-Simpson categories (which measure wind only), and why storm surge and inland flooding cause most deaths. Covers when to evacuate, sheltering in place, and the carbon monoxide, electrocution, and heat dangers after the storm.",
   "shortDescription": "Evacuation zones, storm surge and flooding, and post-storm CO and electrocution",
@@ -23,7 +23,7 @@
   "author": "Offline Owl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50,

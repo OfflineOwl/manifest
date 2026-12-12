@@ -1,6 +1,6 @@
 {
   "id": "x2a9",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "Sealing a Room",
   "description": "Explains when to seal a room (chemical releases) and when not to (radiation, fire, tornadoes), and why chemical shelters go above ground while radiation shelters go to the basement or center. Gives room selection, materials, a step-by-step sealing procedure, air and time limits, and unsealing after the all-clear.",
   "shortDescription": "For chemical releases: pick an above-ground room, seal it, know the time limits",
@@ -23,7 +23,7 @@
   "author": "Offline Owl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50,

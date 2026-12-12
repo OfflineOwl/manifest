@@ -1,6 +1,6 @@
 {
   "id": "i6l3",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "Landslide Awareness",
   "description": "What to do in the seconds before a landslide or debris flow reaches you, and how to avoid being there at all. Covers warning sounds and signs, fast versus slow slides, who is at risk, the sharply higher danger below wildfire burn scars, driving in storms, and safety and recovery afterward.",
   "shortDescription": "Debris flow warning signs, burn-scar risk, and where to go in seconds",
@@ -24,7 +24,7 @@
   "author": "Offline Owl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50,

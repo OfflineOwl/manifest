@@ -1,6 +1,6 @@
 {
   "id": "e0h7",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "Wildfire Preparedness",
   "description": "Follows the Ready, Set, Go! approach: defensible space and home hardening before fire season, leaving early, and what to do if trapped in a car, on foot, or at home. Covers smoke and the Air Quality Index, N95 respirators and clean rooms, and returning home safely.",
   "shortDescription": "Ready, Set, Go!, defensible space zones, leaving early, and wildfire smoke",
@@ -23,7 +23,7 @@
   "author": "Offline Owl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50,

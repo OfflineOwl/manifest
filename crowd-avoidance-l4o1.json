@@ -1,6 +1,6 @@
 {
   "id": "l4o1",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "Crowd Avoidance",
   "description": "Explains how crowd crushes kill by compression, the density warning signs you can feel, and how to choose safer spots and leave early. Covers what to do if you are caught in a crush (arms up, stay on your feet, move diagonally to the edge), avoiding demonstrations that turn violent, and CDC first aid for tear gas and pepper spray. Includes a household drill and practice scenarios.",
   "shortDescription": "Spot a dangerous crowd early, survive a crush, and handle tear gas",
@@ -23,7 +23,7 @@
   "author": "Offline Owl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50,

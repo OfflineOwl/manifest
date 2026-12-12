@@ -1,6 +1,6 @@
 {
   "id": "j6m3",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "Lockdown Procedures",
   "description": "Plain-text guide to locking down when a violent threat is in or near a building: run if you can, otherwise locks, lights, out of sight. Covers calling or texting 911, the difference between lockdown, secure, and shelter, what to do when police arrive, how a lockdown ends, and guidance for schools, parents, workplaces, and homes. Includes a checklist, a drill, and practice scenarios.",
   "shortDescription": "Run if you can; otherwise locks, lights, out of sight until police come",
@@ -23,7 +23,7 @@
   "author": "Offline Owl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50,

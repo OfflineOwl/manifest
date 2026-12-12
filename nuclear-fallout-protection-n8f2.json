@@ -1,6 +1,6 @@
 {
   "id": "n8f2",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "Nuclear Fallout Protection",
   "description": "What to do in the first minutes after a nuclear explosion: get into a sturdy building, move to the basement or center, take off outer clothing and wash, and stay inside at least 24 hours. Covers FEMA protection factors, the 7-10 decay rule, potassium iodide, food and water, pets, and signs of radiation sickness.",
   "shortDescription": "Get inside, basement or center, 24+ hours, cleanup, KI rules, and the 7-10 rule",
@@ -23,7 +23,7 @@
   "author": "Offline Owl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50,

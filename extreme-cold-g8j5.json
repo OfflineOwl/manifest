@@ -1,6 +1,6 @@
 {
   "id": "g8j5",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "Extreme Cold",
   "description": "Plain-text guide to recognizing and treating hypothermia and frostbite following CDC and AHA first aid, plus wind chill and who is most at risk. Covers dressing in layers, staying warm without heat, surviving if stranded in a vehicle or caught outside, and a winter car kit.",
   "shortDescription": "Hypothermia and frostbite first aid, staying warm, and surviving a stranded car",
@@ -23,7 +23,7 @@
   "author": "Offline Owl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50,

@@ -1,6 +1,6 @@
 {
   "id": "t6w3",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "Decontamination Basics",
   "description": "Step-by-step self-decontamination after chemical, biological, or radiological exposure: remove and double-bag clothing, wash gently with soap and water, flush eyes, and know when to call Poison Control or 911. Covers differences by contamination type, children, pets, wounds, and safely helping others.",
   "shortDescription": "Clothes off within 10 minutes, double-bag, wash 2-3 minutes, flush eyes",
@@ -23,7 +23,7 @@
   "author": "Offline Owl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50,
