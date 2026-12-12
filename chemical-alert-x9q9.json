@@ -1,0 +1,37 @@
+{
+  "id": "x9q9",
+  "version": "1.0.0",
+  "title": "Chemical Alert",
+  "description": "A toxic chemical has been released nearby: leave, or seal yourself in? A short question tree puts official instructions first, then asks where you are and what you can see, smell or feel, and ends in which way to move or the steps to shelter. Includes the room-sealing steps in order, how long the air in a sealed room lasts and when to come out, how to get a chemical off skin, eyes and clothes, a card to copy, a plastic-and-tape calculator and seven practice scenarios. A Learn tab teaches the why in seven animated, interactive lessons: reading the wind, where heavy gas gathers, the sealed-room clock, how chemicals react, what each kind of agent does to the body, decontamination, and the history of chemical weapons. Works fully offline.",
+  "shortDescription": "Chemical release nearby: leave or seal in, the steps, and animated lessons",
+  "type": "tool",
+  "category": "survival",
+  "tags": [
+    "chemical",
+    "hazmat",
+    "shelter-in-place",
+    "sealed-room",
+    "evacuation",
+    "decontamination",
+    "cbrn",
+    "decision",
+    "lessons",
+    "interactive",
+    "offline"
+  ],
+  "localContent": {
+    "repo": "https://github.com/offlineowl/content",
+    "path": "resource/chemical-alert-x9q9",
+    "ref": "main",
+    "entryPoint": "index.html",
+    "format": "html"
+  },
+  "license": "cc-by-sa",
+  "author": "Offline Owl Contributors",
+  "language": "en",
+  "createdAt": "2026-12-11T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
+  "verified": true,
+  "featured": false,
+  "priority": 50
+}
