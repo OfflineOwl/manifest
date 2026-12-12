@@ -1,6 +1,6 @@
 {
   "id": "o8r6",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "Managing Chronic Conditions",
   "description": "Plain-text plan for keeping diabetes, heart disease, asthma and COPD, kidney failure, epilepsy, and mental health conditions stable when the pharmacy, fridge, and power are gone. Covers the medication list, refills and running low, insulin storage limits without refrigeration, oxygen and powered devices in outages, the dialysis emergency diet, and when to call 911.",
   "shortDescription": "Medicines, insulin, oxygen, and dialysis when power and pharmacies fail",
