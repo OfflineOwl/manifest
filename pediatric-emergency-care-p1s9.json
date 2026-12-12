@@ -1,6 +1,6 @@
 {
   "id": "p1s9",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "Pediatric Emergency Care",
   "description": "Covers the emergencies most likely to hit a child: CPR and choking under the 2025 guidelines, when a fever needs care, medication safety, dehydration, croup, asthma, head injuries, burns, and poisoning, with a clear list of when to call 911.",
   "shortDescription": "Child CPR and choking, fever, dehydration, croup, asthma, and poisoning",
@@ -23,7 +23,7 @@
   "author": "Offline Owl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50,

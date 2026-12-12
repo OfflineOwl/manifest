@@ -1,6 +1,6 @@
 {
   "id": "m9p7",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "CPR & Rescue Breathing",
   "description": "Step-by-step CPR updated to the 2025 American Heart Association guidelines: compression depth and rate, hands-only CPR, AED use, and how child and infant CPR differ. Covers choking victims who become unresponsive, drowning, overdose, pregnancy, and when to stop.",
   "shortDescription": "2025 AHA CPR for adults, children, and infants, hands-only CPR, and AEDs",
@@ -23,7 +23,7 @@
   "author": "Offline Owl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50,

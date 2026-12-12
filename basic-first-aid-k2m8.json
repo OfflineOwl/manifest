@@ -1,6 +1,6 @@
 {
   "id": "k2m8",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "Basic First Aid",
   "description": "Starts with what to do first, then covers checking an injured person, CPR, severe bleeding, and the 2025 choking steps (back blows plus abdominal thrusts). Also covers the recovery position, shock, low blood sugar, seizures, anaphylaxis, wound care, and kit essentials for when help is far away.",
   "shortDescription": "First steps, CPR, bleeding, 2025 choking steps, shock, seizures, anaphylaxis",
@@ -23,7 +23,7 @@
   "author": "Offline Owl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50,

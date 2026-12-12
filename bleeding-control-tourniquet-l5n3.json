@@ -1,6 +1,6 @@
 {
   "id": "l5n3",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "Bleeding Control & Tourniquet Use",
   "description": "Follows the Stop the Bleed sequence for life-threatening bleeding: call for help, press hard, apply a tourniquet 2–3 inches above an arm or leg wound, and pack deep wounds. Covers improvised tourniquets, neck, chest, and belly wounds, internal bleeding, shock, and a bleeding control kit.",
   "shortDescription": "Stop the Bleed steps: pressure, tourniquet placement, and wound packing",
@@ -23,7 +23,7 @@
   "author": "Offline Owl Contributors",
   "language": "en",
   "createdAt": "2026-01-31T00:00:00.000Z",
-  "updatedAt": "2026-11-27T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
   "verified": true,
   "featured": false,
   "priority": 50,
