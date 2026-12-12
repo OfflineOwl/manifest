@@ -1,0 +1,35 @@
+{
+  "id": "r9f4",
+  "version": "1.0.0",
+  "title": "Daylight",
+  "description": "Work out daylight with no signal. Pick a place from a built-in list or type its latitude and longitude, and Daylight shows how much usable light is left right now, when it gets dark, sunrise, sunset, both ends of civil twilight and the length of the day for any date, and how much of the moon is lit tonight and when it is up. A dial shows where the sun is from true north, where it rises and sets, and how to find north by the sun with no phone. Times are rounded toward less light, and the days the sun does not rise or set are said in words. Works fully offline and never asks for your location.",
+  "shortDescription": "Light left, sunset, twilight, moon and true north, with no signal",
+  "type": "tool",
+  "category": "communication",
+  "tags": [
+    "daylight",
+    "sunrise",
+    "sunset",
+    "twilight",
+    "moon-phase",
+    "navigation",
+    "direction",
+    "interactive",
+    "offline"
+  ],
+  "localContent": {
+    "repo": "https://github.com/offlineowl/content",
+    "path": "resource/daylight-r9f4",
+    "ref": "main",
+    "entryPoint": "index.html",
+    "format": "html"
+  },
+  "license": "cc-by-sa",
+  "author": "Offline Owl Contributors",
+  "language": "en",
+  "createdAt": "2026-12-11T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
+  "verified": true,
+  "featured": false,
+  "priority": 50
+}
