@@ -1,0 +1,40 @@
+{
+  "id": "g7g5",
+  "version": "1.0.0",
+  "title": "First Aid Now",
+  "description": "For the moment someone in front of you is hurt or sick. Say what you see and reach the first steps in two or three taps, each technique drawn as a moving picture: CPR for an adult, child or baby, choking, heavy bleeding, chest pain, stroke, severe allergic reaction, seizure, burns, overdose and poisoning, drowning, heat stroke and hypothermia. Live tools help in the moment: a CPR beat that counts 30 and 2, a seizure clock, cooling and rinsing timers, and a one-tap time stamp for a tourniquet or a stroke. Ten short lessons teach the same moves by doing: tap the right spot on a body, put the steps in order, hold pressure without letting go. Works fully offline; it doesn't replace emergency services or a hands-on class.",
+  "shortDescription": "Illustrated first aid for the next two minutes, with lessons you do",
+  "type": "tool",
+  "category": "medical",
+  "tags": [
+    "first-aid",
+    "emergency",
+    "cpr",
+    "choking",
+    "bleeding",
+    "stroke",
+    "heart-attack",
+    "burns",
+    "poisoning",
+    "overdose",
+    "lessons",
+    "illustrated",
+    "interactive",
+    "offline"
+  ],
+  "localContent": {
+    "repo": "https://github.com/offlineowl/content",
+    "path": "resource/first-aid-now-g7g5",
+    "ref": "main",
+    "entryPoint": "index.html",
+    "format": "html"
+  },
+  "license": "cc-by-sa",
+  "author": "Offline Owl Contributors",
+  "language": "en",
+  "createdAt": "2026-12-11T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
+  "verified": true,
+  "featured": false,
+  "priority": 50
+}
