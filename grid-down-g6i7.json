@@ -1,0 +1,38 @@
+{
+  "id": "g6i7",
+  "version": "1.0.0",
+  "title": "Grid Down",
+  "description": "For a power outage that covers a region or a country and may last weeks or months. An outage clock shows what stops working and roughly when, marks each claim as documented, a planning figure or not known, and gives the steps for the first hour, day, week and month. Interactive diagrams follow power from the plant to your breaker panel, show why plugging a generator into a wall outlet electrocutes line crews and how a transfer switch prevents it, and show how a lithium iron phosphate (LiFePO4) cell works. Calculators find which of your supplies runs out first, the smallest generator that will start a well pump, and the battery and solar panel to buy for a long outage. Includes a plan for powered and refrigerated medical care, a reference card and a practice quiz. Works fully offline.",
+  "shortDescription": "A long power outage: what fails next, what to do, and safe backup power",
+  "type": "tool",
+  "category": "survival",
+  "tags": [
+    "power-outage",
+    "grid-down",
+    "emp",
+    "solar-storm",
+    "generator",
+    "transfer-switch",
+    "well-pump",
+    "lifepo4",
+    "battery",
+    "medical-devices",
+    "interactive",
+    "offline"
+  ],
+  "localContent": {
+    "repo": "https://github.com/offlineowl/content",
+    "path": "resource/grid-down-g6i7",
+    "ref": "main",
+    "entryPoint": "index.html",
+    "format": "html"
+  },
+  "license": "cc-by-sa",
+  "author": "Offline Owl Contributors",
+  "language": "en",
+  "createdAt": "2026-12-11T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
+  "verified": true,
+  "featured": false,
+  "priority": 50
+}
