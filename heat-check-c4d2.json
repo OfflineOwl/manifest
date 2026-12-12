@@ -1,0 +1,35 @@
+{
+  "id": "c4d2",
+  "version": "1.0.0",
+  "title": "Heat Check",
+  "description": "How dangerous is this heat, and what do you do when someone is overheating? A heat index calculator in °F or °C gives the NWS risk level and what it means, allows for direct sun and people at higher risk, and has a table for estimating humidity when there is no forecast. A first aid tree asks the signs of heat stroke first, then heat exhaustion and cramps, from CDC, NWS, OSHA and NIOSH. Also covers who is at higher risk and what to do when the power is out, with reference cards and a practice drill. Works fully offline.",
+  "shortDescription": "Heat index, how dangerous the heat is, and first aid for heat stroke",
+  "type": "tool",
+  "category": "survival",
+  "tags": [
+    "heat",
+    "heat-index",
+    "heat-stroke",
+    "heat-exhaustion",
+    "humidex",
+    "summer",
+    "first-aid",
+    "interactive",
+    "offline"
+  ],
+  "localContent": {
+    "repo": "https://github.com/offlineowl/content",
+    "path": "resource/heat-check-c4d2",
+    "ref": "main",
+    "entryPoint": "index.html",
+    "format": "html"
+  },
+  "license": "cc-by-sa",
+  "author": "Offline Owl Contributors",
+  "language": "en",
+  "createdAt": "2026-12-11T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
+  "verified": true,
+  "featured": false,
+  "priority": 50
+}
