@@ -1,0 +1,37 @@
+{
+  "id": "d7i4",
+  "version": "1.0.0",
+  "title": "Kid Drills",
+  "description": "Practice for a child of about five to ten, with a grown-up beside them. A parent saves the child's name, address, one or two phone numbers and the family meeting spot; each number is typed twice and confirmed before it is saved, and everything stays on the device. The child then says their whole name, taps a phone number from memory on a pretend keypad, builds their address, decides whether a situation means call 911 or tell a grown-up, and rehearses what to say to the call-taker. Drills for Drop, Cover and Hold On, getting out of a house fire, and Stop, Drop and Roll follow as a few steps each. Nothing in it can place a call, and it teaches that 911 is never called for practice.",
+  "shortDescription": "A child learns their name, number and address, 911 and safety drills",
+  "type": "tool",
+  "category": "survival",
+  "tags": [
+    "children",
+    "kids",
+    "family",
+    "911",
+    "phone-number",
+    "address",
+    "earthquake",
+    "fire-drill",
+    "drills",
+    "interactive",
+    "offline"
+  ],
+  "localContent": {
+    "repo": "https://github.com/offlineowl/content",
+    "path": "resource/kid-drills-d7i4",
+    "ref": "main",
+    "entryPoint": "index.html",
+    "format": "html"
+  },
+  "license": "cc-by-sa",
+  "author": "Offline Owl Contributors",
+  "language": "en",
+  "createdAt": "2026-12-11T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
+  "verified": true,
+  "featured": false,
+  "priority": 50
+}
