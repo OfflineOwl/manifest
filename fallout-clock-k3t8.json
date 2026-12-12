@@ -1,0 +1,35 @@
+{
+  "id": "k3t8",
+  "version": "1.0.0",
+  "title": "Fallout Clock",
+  "description": "What to do in the minutes and days after a nuclear explosion within sight or reach of you, and a way to learn it beforehand. A short decision tree asks about official instructions first, then where you are, and ends in what to do this minute. Tap through a cutaway of your kind of building to find its best spot, from FEMA's building-protection figures. Set the clock once and it keeps count, on a curve you can drag to see how fast the outdoor level falls by the 7-10 rule, beside the 24-hour minimum stay. Step-through pictures show how fallout works, what each clean-off step removes and what potassium iodide does and does not do. Also covers food and water, family elsewhere, a reference card and a practice quiz. It cannot measure radiation and never tells you it is safe to go out. Works fully offline.",
+  "shortDescription": "Where to shelter after a nuclear explosion, how long, and how fallout decays",
+  "type": "tool",
+  "category": "survival",
+  "tags": [
+    "nuclear",
+    "fallout",
+    "radiation",
+    "shelter",
+    "decontamination",
+    "potassium-iodide",
+    "decision",
+    "interactive",
+    "offline"
+  ],
+  "localContent": {
+    "repo": "https://github.com/offlineowl/content",
+    "path": "resource/fallout-clock-k3t8",
+    "ref": "main",
+    "entryPoint": "index.html",
+    "format": "html"
+  },
+  "license": "cc-by-sa",
+  "author": "Offline Owl Contributors",
+  "language": "en",
+  "createdAt": "2026-12-11T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
+  "verified": true,
+  "featured": false,
+  "priority": 50
+}
