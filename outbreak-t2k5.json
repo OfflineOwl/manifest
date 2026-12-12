@@ -1,0 +1,38 @@
+{
+  "id": "t2k5",
+  "version": "1.0.0",
+  "title": "Outbreak",
+  "description": "For a household told that a biological attack or a dangerous outbreak is under way. A short decision tree asks what officials have said to do and which agent they named (anthrax, botulism, plague, smallpox, tularemia, a viral hemorrhagic fever, a new pandemic illness, or nothing yet) and ends in a plain facts card: whether it spreads between people, how long until symptoms, what treatment or prevention exists and how officials hand it out, and what to do now. It also has a sick-room checklist, rules for the one caregiver, a bleach dilution calculator, the order for putting protective gear on and taking it off, a day log of temperature and symptoms for each person that stays on the device, and a practice quiz. Works fully offline.",
+  "shortDescription": "What an announced outbreak means for your household, plus a daily symptom log",
+  "type": "tool",
+  "category": "medical",
+  "tags": [
+    "outbreak",
+    "bioterrorism",
+    "pandemic",
+    "quarantine",
+    "isolation",
+    "home-care",
+    "disinfection",
+    "bleach",
+    "symptom-log",
+    "decision",
+    "interactive",
+    "offline"
+  ],
+  "localContent": {
+    "repo": "https://github.com/offlineowl/content",
+    "path": "resource/outbreak-t2k5",
+    "ref": "main",
+    "entryPoint": "index.html",
+    "format": "html"
+  },
+  "license": "cc-by-sa",
+  "author": "Offline Owl Contributors",
+  "language": "en",
+  "createdAt": "2026-12-11T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
+  "verified": true,
+  "featured": false,
+  "priority": 50
+}
